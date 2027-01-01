@@ -1,0 +1,43 @@
+# Contribuição
+
+Este projeto recebe propostas de padrões, políticas, documentação, exemplos e automações genéricas. Antes de contribuir, leia [AGENTS.md](AGENTS.md) e a [política de confidencialidade](policies/confidentiality.md).
+
+## Fluxo de contribuição
+
+1. Verifique as [issues existentes](https://github.com/dvmarques/engineering-playbook/issues) e o catálogo para evitar duplicação.
+2. Abra ou refine uma issue com objetivo, escopo e critérios de aceite.
+3. Crie uma branch temporária a partir de main: docs/, feature/ ou fix/, seguida de identificador da issue e descrição curta em inglês.
+4. Implemente somente o escopo acordado. Atualize os índices e o changelog conforme necessário.
+5. Valide a alteração e revise a confidencialidade antes de enviar a branch.
+6. Abra uma PR vinculada à issue, preferencialmente uma PR por issue. Informe o que mudou, como foi verificado e o que permanece pendente.
+7. Integre somente após revisão e aprovação, preferindo squash merge. Publique uma versão apenas quando autorizada.
+
+```mermaid
+flowchart LR
+    I["Issue"] --> B["Branch a partir de main"]
+    B --> V["Alteração e validação"]
+    V --> P["Pull request"]
+    P --> R{"Aprovada?"}
+    R -->|Não| V
+    R -->|Sim| M["Merge em main"]
+```
+
+O repositório usa GitHub Flow: não há branch develop. A futura documentação de governança Git apresentará também outros modelos, de acordo com as necessidades do projeto.
+
+## Conteúdo de um padrão
+
+Inclua título, objetivo, contexto de aplicação, nível de exigência, requisitos, alternativas, exceções, critérios de validação e referências públicas. Registre limitações e status de maturidade. Use Markdown, tabelas e diagramas Mermaid quando úteis.
+
+## Checklist de revisão
+
+- [ ] Escopo e critérios de aceite da issue atendidos.
+- [ ] Nomes técnicos em inglês e conteúdo em português.
+- [ ] Links relativos e índices consistentes.
+- [ ] Exemplos originais ou com autorização adequada e atribuição quando necessária.
+- [ ] Nenhuma informação privada, credencial, identificador interno ou origem corporativa exposta.
+- [ ] Testes ou verificações realizados e limitações descritas.
+- [ ] Changelog atualizado quando aplicável.
+
+## Direitos de publicação
+
+Envie apenas material que você tenha autorização para publicar. Cite referências públicas sem copiar material protegido de forma indevida. A [decisão sobre a licença](policies/publication-license.md) ainda está pendente; não presuma permissão de redistribuição deste conteúdo.
