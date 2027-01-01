@@ -5,11 +5,11 @@ Este projeto recebe propostas de padrões, políticas, documentação, exemplos 
 ## Fluxo de contribuição
 
 1. Verifique as [issues existentes](https://github.com/dvmarques/engineering-playbook/issues) e o catálogo para evitar duplicação.
-2. Abra ou refine uma issue com objetivo, escopo e critérios de aceite.
-3. Crie uma branch temporária a partir de main: docs/, feature/ ou fix/, seguida de identificador da issue e descrição curta em inglês.
+2. Abra ou refine uma issue com objetivo, escopo, critérios de aceite, assignee e labels pertinentes.
+3. Crie uma branch temporária a partir de main: `docs/`, `feature/`, `fix/`, `chore/` ou `ci/`, seguida de identificador da issue e descrição curta em inglês.
 4. Implemente somente o escopo acordado. Atualize os índices e o changelog conforme necessário.
 5. Valide a alteração e revise a confidencialidade antes de enviar a branch.
-6. Abra uma PR vinculada à issue, preferencialmente uma PR por issue. Informe o que mudou, como foi verificado e o que permanece pendente.
+6. Abra uma PR vinculada à issue, preferencialmente uma PR por issue, com assignee e labels pertinentes. Informe o que mudou, como foi verificado e o que permanece pendente; mantenha os checklists da issue e da PR atualizados.
 7. Integre somente após revisão e aprovação, preferindo squash merge. Publique uma versão apenas quando autorizada.
 
 ```mermaid
@@ -22,6 +22,8 @@ flowchart LR
     R -->|Sim| M["Merge em main"]
 ```
 
+Por padrão, o assignee de issues e PRs é `dvmarques`, salvo orientação explícita em contrário. As labels devem refletir o domínio e a natureza da entrega; mantenha as já pertinentes e confira os metadados após a criação.
+
 O repositório usa GitHub Flow: não há branch develop. A futura documentação de governança Git apresentará também outros modelos, de acordo com as necessidades do projeto.
 
 ## Conteúdo de um padrão
@@ -31,6 +33,7 @@ Inclua título, objetivo, contexto de aplicação, nível de exigência, requisi
 ## Checklist de revisão
 
 - [ ] Escopo e critérios de aceite da issue atendidos.
+- [ ] Assignee e labels conferidos na issue e na PR; checklists atualizados.
 - [ ] Nomes técnicos em inglês e conteúdo em português.
 - [ ] Links relativos e índices consistentes.
 - [ ] Exemplos originais ou com autorização adequada e atribuição quando necessária.

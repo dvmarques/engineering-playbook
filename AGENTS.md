@@ -22,10 +22,11 @@ Não publique nomes de organizações ou projetos privados, identificadores inte
 ## Fluxo de trabalho deste repositório
 
 - Use a issue como referência de escopo e critérios de aceite.
+- Ao criar ou atualizar issues e PRs deste repositório, garanta assignee e labels pertinentes ao domínio. Use o mantenedor `dvmarques` como assignee padrão, salvo indicação explícita de outro responsável. Preserve labels existentes pertinentes e confira os metadados após a gravação.
 - Crie uma branch temporária a partir de main, com prefixo apropriado e número da issue (por exemplo, docs/42-example).
 - Prepare alterações pequenas e coerentes. Atualize índices e CHANGELOG.md quando houver entrega relevante.
 - Revise conteúdo, links locais, exemplos, fontes e confidencialidade antes de publicar.
-- Abra PR vinculada à issue, descreva mudanças, evidências, limitações e pendências.
+- Abra PR vinculada à issue, descreva mudanças, evidências, limitações e pendências. Mantenha os checklists da issue e da PR atualizados; marque somente critérios efetivamente verificados e deixe decisões pendentes explícitas.
 - Não faça merge, release, mudança de visibilidade, administração de permissões ou operação destrutiva sem autorização explícita. Não altere outros projetos por inferência.
 - Use a main como única branch permanente e prefira squash merge para PRs comuns após aprovação. A política geral de fluxos Git será refinada na issue #2.
 
