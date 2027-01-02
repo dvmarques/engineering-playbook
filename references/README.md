@@ -124,6 +124,14 @@ Catálogo de fontes públicas e decisões técnicas genéricas. Referências nã
 - [Google SRE Workbook: implementação de SLOs](https://sre.google/workbook/implementing-slos/) — indicadores e objetivos.
 - [Google SRE Workbook: alertas por SLO](https://sre.google/workbook/alerting-on-slos/) — burn rate e janelas.
 - [Prometheus: Alertmanager](https://prometheus.io/docs/alerting/latest/alertmanager/) — agrupamento e roteamento.
+- [OpenSpec: introdução e fluxo](https://github.com/Fission-AI/OpenSpec/blob/main/docs/getting-started.md) — organização e perfis.
+- [OpenSpec: conceitos](https://github.com/Fission-AI/OpenSpec/blob/main/docs/concepts.md) — specs, deltas, schemas e archive.
+- [OpenSpec: workflows](https://github.com/Fission-AI/OpenSpec/blob/main/docs/workflows.md) — iteração, verificação e consolidação.
+- [OpenSpec: CLI](https://github.com/Fission-AI/OpenSpec/blob/main/docs/cli.md) — comandos e validação; confirmar versão instalada.
+- [GitHub Spec Kit](https://github.com/github/spec-kit) — alternativa de implementação de SDD.
+- [Michael Nygard: Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) — registro leve de decisões arquiteturais.
+- [ADR Templates](https://adr.github.io/adr-templates/) — alternativas de estrutura e status.
+- [MADR](https://adr.github.io/madr/) — registro de alternativas, decisão e justificativa.
 - [Semantic Versioning](https://semver.org/) — convenção de versionamento.
 
 Ao acrescentar uma referência, registre finalidade, versão ou data quando relevante e eventuais limitações. Não inclua referências privadas nem dados capazes de identificar experiências profissionais de origem.

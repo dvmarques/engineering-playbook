@@ -18,7 +18,8 @@ Cada padrão deve descrever objetivo, aplicabilidade, nível de exigência (obri
 | [CI/CD e quality gates](ci-cd.md) | Recomendado; controles obrigatórios quando adotados | Documentado |
 | [Gestão de releases e versionamento](release-management.md) | Recomendado; controles obrigatórios quando adotados | Documentado |
 | [Observabilidade de software](observability.md) | Recomendado; controles obrigatórios quando adotados | Documentado |
+| [SDD e decisões arquiteturais](spec-driven-development.md) | Recomendado; controles obrigatórios quando adotados | Documentado |
 
-Os demais temas estão no [roadmap de issues](https://github.com/dvmarques/engineering-playbook/issues): especificações.
+Consulte o [roadmap de issues](https://github.com/dvmarques/engineering-playbook/issues) para acompanhar a evolução do catálogo.
 
 As [políticas](../policies/README.md) detalham critérios de decisão; os [perfis](../profiles/README.md) explicam a aplicação por tecnologia. Consulte o [índice geral](../README.md).
