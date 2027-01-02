@@ -1,0 +1,6 @@
+flowchart TD
+    A["Avaliar ciclo de entrega"] --> B{"É necessário manter desenvolvimento e versão estável em linhas distintas?"}
+    B -->|Não| C["GitHub Flow"]
+    B -->|Sim| D["GitFlow"]
+    C --> E["Registrar modelo e controles"]
+    D --> E

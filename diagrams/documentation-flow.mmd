@@ -1,0 +1,6 @@
+flowchart TD
+    A["Atualizar fonte Mermaid"] --> B["Gerar SVG"]
+    B --> C["Validar links e renderização"]
+    C --> D{"Validação aprovada?"}
+    D -->|Não| A
+    D -->|Sim| E["Revisar a PR"]

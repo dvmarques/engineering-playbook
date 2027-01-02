@@ -12,15 +12,9 @@ Este projeto recebe propostas de padrões, políticas, documentação, exemplos 
 6. Abra uma PR vinculada à issue, preferencialmente uma PR por issue, com assignee e labels pertinentes. Informe o que mudou, como foi verificado e o que permanece pendente; registre evidências na PR e valide os checklists finais de aceite da issue e da PR na etapa de fechamento, após revisão e aprovação do mantenedor.
 7. Integre somente após revisão e aprovação, preferindo squash merge. Publique uma versão apenas quando autorizada.
 
-```mermaid
-flowchart LR
-    I["Issue"] --> B["Branch a partir de main"]
-    B --> V["Alteração e validação"]
-    V --> P["Pull request"]
-    P --> R{"Aprovada?"}
-    R -->|Não| V
-    R -->|Sim| M["Merge em main"]
-```
+![Fluxo de contribuição: issue, branch, validação, PR, aprovação e merge](diagrams/contribution-flow.svg)
+
+[Fonte Mermaid](diagrams/contribution-flow.mmd)
 
 Por padrão, o assignee de issues e PRs é `dvmarques`, salvo orientação explícita em contrário. As labels devem refletir o domínio e a natureza da entrega; mantenha as já pertinentes e confira os metadados após a criação.
 
@@ -28,7 +22,7 @@ O repositório usa GitHub Flow: não há branch develop. O [padrão de governan�
 
 ## Conteúdo de um padrão
 
-Inclua título, objetivo, contexto de aplicação, nível de exigência, requisitos, alternativas, exceções, critérios de validação e referências públicas. Registre limitações e status de maturidade. Use Markdown, tabelas e diagramas Mermaid quando úteis.
+Inclua título, objetivo, contexto de aplicação, nível de exigência, requisitos, alternativas, exceções, critérios de validação e referências públicas. Registre limitações e status de maturidade. Use Markdown, tabelas e diagramas Mermaid quando úteis. Consulte o [padrão de documentação](standards/documentation.md), o [modelo de padrão](templates/standard.md) e o [guia de geração e validação](tools/docs/README.md).
 
 ## Checklist de revisão
 

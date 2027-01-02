@@ -1,0 +1,17 @@
+gitGraph
+    commit id: "Base estavel" tag: "v1.0.0"
+    branch develop
+    checkout develop
+    commit id: "Preparacao"
+    branch "feature/42"
+    checkout "feature/42"
+    commit id: "Funcionalidade"
+    checkout develop
+    merge "feature/42" id: "M1"
+    branch "release/1.1.0"
+    checkout "release/1.1.0"
+    commit id: "Estabilizacao"
+    checkout main
+    merge "release/1.1.0" tag: "v1.1.0" id: "M2"
+    checkout develop
+    merge main id: "M3"

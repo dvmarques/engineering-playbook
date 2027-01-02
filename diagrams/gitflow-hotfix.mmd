@@ -1,0 +1,13 @@
+gitGraph
+    commit id: "Versao publicada" tag: "v1.1.0"
+    branch develop
+    checkout develop
+    commit id: "Mudancas futuras"
+    checkout main
+    branch "hotfix/43"
+    checkout "hotfix/43"
+    commit id: "Correcao urgente"
+    checkout main
+    merge "hotfix/43" tag: "v1.1.1" id: "M1"
+    checkout develop
+    merge main id: "M2"

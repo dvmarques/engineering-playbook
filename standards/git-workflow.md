@@ -21,14 +21,9 @@ Manter mudanças rastreáveis, reduzir o risco de integração e preservar a rel
 | Correções urgentes em produção enquanto há mudanças não publicadas | Partir da versão afetada, quando necessário | hotfix a partir da linha estável |
 | Custo de manutenção | Menor | Maior: sincronização entre linhas |
 
-```mermaid
-flowchart TD
-    A["Avaliar ciclo de entrega"] --> B{"É necessário manter desenvolvimento e versão estável em linhas distintas?"}
-    B -->|Não| C["GitHub Flow"]
-    B -->|Sim| D["GitFlow"]
-    C --> E["Registrar modelo e controles"]
-    D --> E
-```
+![Decisão entre GitHub Flow e GitFlow](../diagrams/git-workflow-selection.svg)
+
+[Fonte Mermaid](../diagrams/git-workflow-selection.mmd)
 
 GitFlow não é obrigatório para projetos com releases versionadas: uma biblioteca ou ferramenta pode publicar versões por tags usando GitHub Flow. A existência de ambientes de teste e produção, isoladamente, também não exige develop. Para múltiplas versões suportadas, podem ser necessárias branches de manutenção adicionais, documentadas como extensão do modelo.
 
@@ -49,21 +44,9 @@ GitFlow não é obrigatório para projetos com releases versionadas: uma bibliot
 
 A branch main é a linha de integração e deve permanecer em condição de publicação. Uma versão já publicada é identificada pela tag e pelos artefatos correspondentes, não necessariamente pelo HEAD atual de main.
 
-```mermaid
-gitGraph
-    commit id: "Base" tag: "v1.0.0"
-    branch docs/42
-    checkout docs/42
-    commit id: "Alteracao revisada"
-    checkout main
-    merge docs/42 type: NORMAL
-    commit id: "Validacao da versao" tag: "v1.1.0"
-    branch fix/43
-    checkout fix/43
-    commit id: "Correcao"
-    checkout main
-    merge fix/43 type: NORMAL tag: "v1.1.1"
-```
+![GitHub Flow: desenvolvimento e correção a partir de main](../diagrams/github-flow.svg)
+
+[Fonte Mermaid](../diagrams/github-flow.mmd)
 
 O diagrama representa o fluxo lógico de integração; o símbolo de merge do Mermaid não prescreve a topologia real de um squash merge. As tags ilustram versões aprovadas, não uma publicação automática a cada PR.
 
@@ -82,45 +65,17 @@ A branch main (ou master) representa a linha estável; develop concentra a evolu
 
 ### Desenvolvimento e release
 
-```mermaid
-gitGraph
-    commit id: "Base estavel" tag: "v1.0.0"
-    branch develop
-    checkout develop
-    commit id: "Preparacao"
-    branch feature/42
-    checkout feature/42
-    commit id: "Funcionalidade"
-    checkout develop
-    merge feature/42
-    branch release/1.1.0
-    checkout release/1.1.0
-    commit id: "Estabilizacao"
-    checkout main
-    merge release/1.1.0 tag: "v1.1.0"
-    checkout develop
-    merge main
-```
+![GitFlow: desenvolvimento, estabilização e release](../diagrams/gitflow-release.svg)
+
+[Fonte Mermaid](../diagrams/gitflow-release.mmd)
 
 Diagrama lógico; PRs comuns podem ser integradas por squash merge, enquanto a promoção de release e a sincronização devem preservar a ancestralidade.
 
 ### Hotfix de versão estável
 
-```mermaid
-gitGraph
-    commit id: "Versao publicada" tag: "v1.1.0"
-    branch develop
-    checkout develop
-    commit id: "Mudancas futuras"
-    checkout main
-    branch hotfix/43
-    checkout hotfix/43
-    commit id: "Correcao urgente"
-    checkout main
-    merge hotfix/43 tag: "v1.1.1"
-    checkout develop
-    merge main
-```
+![GitFlow: hotfix na linha estável e propagação para develop](../diagrams/gitflow-hotfix.svg)
+
+[Fonte Mermaid](../diagrams/gitflow-hotfix.mmd)
 
 | Branch | Origem | Destino | Integração preferencial |
 | --- | --- | --- | --- |
@@ -193,9 +148,9 @@ Configuração recomendada no GitHub, a ser aplicada somente com autorização a
 | Squash merge | Habilitado |
 | Exclusão automática de branches integradas | Habilitada |
 | Proteção da main | Não configurada |
-| CI e checks obrigatórios | Não configurados nesta etapa |
+| CI e checks obrigatórios | Não configurados na data da observação |
 
-A configuração administrativa e a implementação de CI não fazem parte desta entrega documental. O estado observado não equivale à implementação de todos os controles recomendados.
+A configuração administrativa e a implementação de CI não fizeram parte da entrega de governança Git. O [padrão de documentação](documentation.md) descreve a validação documental introduzida posteriormente. O estado observado não equivale à implementação de todos os controles recomendados.
 
 ## Validação de adoção
 
