@@ -1,0 +1,14 @@
+# Licenciamento do Engineering Playbook
+
+Copyright (c) 2027 dvmarques
+
+O conteúdo original deste repositório é distribuído conforme sua natureza:
+
+- Documentação, padrões, políticas, diagramas, checklists, textos de skills e modelos de documentos: Creative Commons Attribution 4.0 International (CC BY 4.0). Texto integral: LICENSES/CC-BY-4.0.txt. Termos oficiais: https://creativecommons.org/licenses/by/4.0/
+- Código, scripts, workflows, configurações executáveis e exemplos de código (inclusive quando incorporados em documentos): MIT. Texto integral: LICENSES/MIT.txt.
+
+Arquivos mistos seguem a licença de cada componente: texto explicativo e diagramas sob CC BY 4.0; trechos de código reutilizáveis sob MIT. Identifique explicitamente a licença quando a natureza do material não for evidente.
+
+Materiais de terceiros seguem seus próprios termos. Preserve seus avisos de autoria e licença. Direitos anteriormente concedidos permanecem sujeitos aos termos da licença sob a qual foram concedidos.
+
+Política de publicação e exemplo de atribuição: policies/publication-license.md.

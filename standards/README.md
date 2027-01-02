@@ -1,0 +1,11 @@
+# Padrões
+
+Requisitos e práticas reutilizáveis, independentes de ferramentas sempre que possível.
+
+Cada padrão deve descrever objetivo, aplicabilidade, nível de exigência (obrigatório, recomendado ou opcional), requisitos, alternativas, exceções, evidências de validação e referências públicas. Diferencie proposta, prática documentada e exemplo validado.
+
+## Catálogo
+
+Em construção. Os primeiros temas estão no [roadmap de issues](https://github.com/dvmarques/engineering-playbook/issues): governança Git, documentação, qualidade, testes, segurança, dependências, CI/CD, releases, observabilidade e especificações.
+
+As [políticas](../policies/README.md) detalham critérios de decisão; os [perfis](../profiles/README.md) explicam a aplicação por tecnologia. Consulte o [índice geral](../README.md).
