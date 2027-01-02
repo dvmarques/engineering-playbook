@@ -1,0 +1,15 @@
+flowchart TD
+    A["PR ou commit de integração"] --> B["Preparar ambiente isolado"]
+    B --> C["Resolver e verificar dependências"]
+    C --> D["Build e testes"]
+    C --> E["Análises e inventário"]
+    D --> F["Consolidar evidências"]
+    E --> F
+    F --> G{"Execução completa?"}
+    G -->|Não| H["Falha técnica: investigar"]
+    G -->|Sim| I{"Gates atendidos?"}
+    I -->|Não| J["Corrigir ou avaliar exceção"]
+    I -->|Sim| K["Registrar aprovação do commit"]
+    H --> L["Reexecutar após correção"]
+    J --> L
+    L --> B

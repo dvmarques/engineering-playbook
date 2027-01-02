@@ -99,6 +99,14 @@ Catálogo de fontes públicas e decisões técnicas genéricas. Referências nã
 - [Composer: uso básico](https://getcomposer.org/doc/01-basic-usage.md) — instalação, atualização e lockfile.
 - [Composer: bibliotecas](https://getcomposer.org/doc/02-libraries.md) — resolução pelo consumidor e validação de intervalos.
 - [Dependabot: otimização de PRs](https://docs.github.com/en/code-security/tutorials/secure-your-dependencies/optimizing-pr-creation-version-updates) — cooldown e comportamento de atualizações de segurança.
+- [Martin Fowler: Continuous Integration](https://martinfowler.com/articles/continuousIntegration.html) — integração frequente e feedback.
+- [Continuous Delivery](https://continuousdelivery.com/) — princípios de entrega contínua.
+- [GitHub Actions: segurança](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions) — permissões, conteúdo não confiável e ações de terceiros.
+- [GitHub Actions: ambientes de deployment](https://docs.github.com/en/actions/deployment/targeting-different-environments/managing-environments-for-deployment) — gates e permissões por ambiente.
+- [GitLab: CI/CD pipelines](https://docs.gitlab.com/ci/pipelines/) — arquitetura de pipeline.
+- [Jenkins: Pipeline](https://www.jenkins.io/doc/book/pipeline/) — orquestração como código.
+- [Cloud Build: visão geral](https://cloud.google.com/build/docs/overview) — execução gerenciada de builds.
+- [SLSA](https://slsa.dev/spec/) — proveniência e integridade de supply chain.
 - [Semantic Versioning](https://semver.org/) — convenção de versionamento.
 
 Ao acrescentar uma referência, registre finalidade, versão ou data quando relevante e eventuais limitações. Não inclua referências privadas nem dados capazes de identificar experiências profissionais de origem.
