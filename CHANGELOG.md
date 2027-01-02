@@ -8,7 +8,6 @@ Histórico das mudanças relevantes do Engineering Playbook. As entradas em **N�
 
 - Estrutura inicial do catálogo, índices de navegação e convenções de contribuição (#1).
 - Instruções para agentes, política de confidencialidade e licenciamento por natureza do conteúdo original: CC BY 4.0 para documentação e MIT para código e automações (#1).
-
 - Padrão de governança Git com GitHub Flow, GitFlow, releases, hotfixes, estratégias de integração e critérios de adoção (#2).
 
 Nenhuma versão publicada até o momento.

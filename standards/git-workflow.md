@@ -43,7 +43,7 @@ GitFlow não é obrigatório para projetos com releases versionadas: uma bibliot
 - Exigir resolução de conflitos e revalidação após alterações relevantes na base ou no conteúdo revisado. Não enfraquecer um gate para obter aprovação.
 - Manter histórico de versões por tags imutáveis por convenção e, quando aplicável, artefatos vinculados ao commit publicado. Usar SemVer quando o projeto expõe contrato de compatibilidade.
 - Não publicar nem implantar automaticamente apenas porque uma branch foi integrada, salvo política de entrega explicitamente aprovada.
-- Excluir branches temporárias após confirmar a integração em todos os destinos necessários e conforme a política autorizada do projeto. Preservar tags e evidências.
+- Excluir branches temporárias após confirmar que seus commits necessários estão preservados em uma linha permanente ou referência durável e que a propagação pendente pode ser feita a partir dela. Se houver destinos que dependam diretamente da branch temporária, mantê-la até concluir a integração em todos eles; não habilitar exclusão automática incompatível com esse fluxo. Preservar tags, commits e evidências.
 
 ## Modelo A — GitHub Flow
 
@@ -133,6 +133,12 @@ gitGraph
 
 A branch release é opcional se não houver estabilização paralela: promover develop por PR quando todo seu conteúdo estiver aprovado para a versão. Não integrar alterações de develop ainda não aprovadas em uma release em estabilização.
 
+### Exclusão de branches e propagação
+
+No GitFlow descrito aqui, a promoção de release ou hotfix integra a branch temporária na linha estável por merge commit. A sincronização posterior parte da linha estável, ou de uma branch de sincronização criada a partir do commit estável correspondente. Assim, a exclusão automática da branch temporária após a primeira integração é aceitável quando todos os commits necessários estão preservados e os destinos restantes não dependem da branch original. A conclusão da atividade continua condicionada à propagação e à validação de todos os destinos aplicáveis.
+
+Se o projeto utiliza PRs diretas da branch temporária para múltiplos destinos, deve mantê-la até a última integração ou desabilitar a exclusão automática incompatível com esse fluxo. Não excluir branches permanentes ou de manutenção ainda suportadas.
+
 ### Procedimento de release
 
 1. Definir escopo e versão; selecionar o commit de develop aprovado para estabilização.
@@ -179,7 +185,17 @@ Configuração recomendada no GitHub, a ser aplicada somente com autorização a
 5. Configurar verificações obrigatórias somente após os workflows existirem e produzirem checks confiáveis. Validar o comportamento com uma PR de teste.
 6. Registrar a configuração efetivamente adotada e quaisquer limitações. Não confundir regra documentada com proteção ativa.
 
-A configuração administrativa e a implementação de CI não fazem parte desta entrega documental.
+### Estado observado em 01/01/2027 (horário de Brasília)
+
+| Configuração | Estado observado |
+| --- | --- |
+| Branch padrão | main |
+| Squash merge | Habilitado |
+| Exclusão automática de branches integradas | Habilitada |
+| Proteção da main | Não configurada |
+| CI e checks obrigatórios | Não configurados nesta etapa |
+
+A configuração administrativa e a implementação de CI não fazem parte desta entrega documental. O estado observado não equivale à implementação de todos os controles recomendados.
 
 ## Validação de adoção
 
@@ -189,7 +205,7 @@ A configuração administrativa e a implementação de CI não fazem parte desta
 - [ ] PR vinculada a issue, responsável, classificação, critérios de aceite e evidências.
 - [ ] Release e hotfix simulados ou validados em ambiente autorizado, quando aplicáveis.
 - [ ] Correções propagadas para todas as linhas afetadas, sem incluir mudanças futuras indevidamente.
-- [ ] Versão publicada rastreável ao commit, tag e artefatos; rollback documentado.
+- [ ] Versão publicada rastreável ao commit, tag e artefatos; estratégia de recuperação e rollback definida conforme a política de releases. O procedimento detalhado de rollback será tratado na [issue #10 — Gestão de releases e versionamento](https://github.com/dvmarques/engineering-playbook/issues/10); este padrão não define sua execução.
 
 ## Referências públicas
 
