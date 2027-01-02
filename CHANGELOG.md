@@ -10,5 +10,6 @@ Histórico das mudanças relevantes do Engineering Playbook. As entradas em **N�
 - Instruções para agentes, política de confidencialidade e licenciamento por natureza do conteúdo original: CC BY 4.0 para documentação e MIT para código e automações (#1).
 - Padrão de governança Git com GitHub Flow, GitFlow, releases, hotfixes, estratégias de integração e critérios de adoção (#2).
 - Padrão de documentação técnica, modelo de padrão, fontes Mermaid e imagens SVG versionadas, com validação de documentação (#3).
+- Padrão de qualidade de código, análise de código morto e dependências, adoção incremental de gates e checklist de validação (#4).
 
 Nenhuma versão publicada até o momento.

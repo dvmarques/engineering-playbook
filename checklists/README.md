@@ -4,4 +4,6 @@ Roteiros de implantação, revisão, auditoria e acompanhamento dos controles de
 
 Cada item deve indicar o requisito correspondente, a evidência esperada e a condição de aplicabilidade. Para auditorias, distinguir implementado, parcial, ausente, não aplicável e não verificado. Não confundir ausência de evidência com comprovação de conformidade.
 
-Nenhum checklist temático está disponível nesta entrega. Consulte os [padrões](../standards/README.md) e o [índice geral](../README.md).
+## Catálogo
+
+- [Qualidade de código e detecção de código morto](code-quality.md) — roteiro de adoção e auditoria. Consulte os [padrões](../standards/README.md) e o [índice geral](../README.md).
