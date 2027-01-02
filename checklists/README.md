@@ -8,5 +8,6 @@ Cada item deve indicar o requisito correspondente, a evidência esperada e a con
 
 - [Qualidade de código e detecção de código morto](code-quality.md) — roteiro de adoção e auditoria.
 - [Estratégia de testes e cobertura](testing-strategy.md) — roteiro de adoção, auditoria e catálogo de cenários.
+- [Segurança de software](software-security.md) — implantação, auditoria e registro de achados.
 
 Consulte os [padrões](../standards/README.md) e o [índice geral](../README.md).
