@@ -43,4 +43,4 @@ Em construção. A estrutura inicial não significa que os padrões, perfis e au
 
 Leia [CONTRIBUTING.md](CONTRIBUTING.md), [AGENTS.md](AGENTS.md) e a [política de confidencialidade](policies/confidentiality.md). Este repositório é público; contribuições devem ser adequadas à publicação desde o primeiro commit.
 
-A licença de distribuição está [em avaliação](policies/publication-license.md). A visibilidade pública não equivale a uma licença de reutilização.
+O conteúdo original deste projeto é disponibilizado sob a [licença MIT](LICENSE), conforme a [política de publicação](policies/publication-license.md). Materiais de terceiros permanecem sujeitos aos seus próprios termos.

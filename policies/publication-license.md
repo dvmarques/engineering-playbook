@@ -1,20 +1,20 @@
 # Licença de publicação
 
-**Status:** proposta, aguardando aprovação do mantenedor.
+**Status:** aprovada pelo mantenedor.
 
 ## Contexto
 
 O repositório é público e pretende reunir documentação, exemplos e automações de engenharia de software. A licença deve esclarecer as permissões de uso, modificação e redistribuição do conteúdo.
 
-## Proposta
+## Decisão
 
-Adotar a licença MIT para os materiais originais que possam ser licenciados pelo mantenedor, incluindo documentação e exemplos próprios. É uma opção permissiva, com preservação dos avisos de copyright e licença e isenção de garantias nos termos da própria licença.
+Adotar uma única [licença MIT](../LICENSE) para o conteúdo original do repositório que possa ser legitimamente licenciado: documentação, diagramas, modelos, scripts, workflows, skills e exemplos próprios. A licença permite uso, adaptação e redistribuição, inclusive comercial, mediante as condições do seu texto, com preservação dos avisos de copyright e licença e isenção de garantias nos termos aplicáveis.
 
-Uma alternativa é separar a licença do código e a licença da documentação (por exemplo, MIT para código e CC BY 4.0 para textos). Essa opção oferece regras específicas para conteúdo, mas aumenta a complexidade de atribuição e manutenção.
+A alternativa de separar a licença de código e documentação (por exemplo, MIT e CC BY 4.0) foi considerada, mas não adotada para evitar complexidade desnecessária de atribuição e manutenção.
 
-## Decisão pendente
+## Limites de publicação
 
-Recomenda-se MIT como ponto de partida pela simplicidade. A decisão depende de aprovação explícita e da confirmação dos direitos de publicação. Nenhum arquivo LICENSE é criado nesta etapa. A visibilidade pública, por si só, não concede licença geral de reutilização. Materiais de terceiros continuam sujeitos aos seus próprios termos.
+A licença não concede direitos sobre materiais de terceiros que o mantenedor não possua. Esses materiais continuam sujeitos aos seus próprios termos e avisos. A autorização de publicação e a compatibilidade das contribuições devem ser verificadas antes de sua inclusão, conforme a [política de confidencialidade](confidentiality.md). A adoção da MIT não altera as restrições de acesso, confidencialidade ou divulgação de fontes privadas.
 
 ## Referências públicas
 

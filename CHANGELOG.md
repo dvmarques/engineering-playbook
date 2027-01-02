@@ -7,6 +7,6 @@ Histórico das mudanças relevantes do Engineering Playbook. As entradas em **N�
 ### Adicionado
 
 - Estrutura inicial do catálogo, índices de navegação e convenções de contribuição (#1).
-- Instruções para agentes, política de confidencialidade e proposta de licença de distribuição (#1).
+- Instruções para agentes, política de confidencialidade e licença MIT para o conteúdo original (#1).
 
 Nenhuma versão publicada até o momento.
