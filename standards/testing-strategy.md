@@ -60,6 +60,18 @@ Selecionar os casos pertinentes ao contexto, sem transformar a lista em obrigaç
 
 Exemplo fictício: uma aplicação de reservas deve impedir duas reservas para o mesmo recurso no mesmo intervalo. Um teste unitário verifica sobreposição de intervalos; um teste de integração verifica a restrição com duas operações concorrentes; um teste de contrato confere o erro previsto pela API; um E2E confirma que a interface comunica o conflito sem criar reserva duplicada. Cada nível protege um risco diferente. A configuração concreta depende da implementação.
 
+## Desempenho e carga
+
+Adotar testes de desempenho quando latência, vazão, capacidade, consumo de recursos ou estabilidade sob carga forem relevantes ao risco e aos requisitos não funcionais. Um benchmark de função isolada não substitui um teste de carga do sistema.
+
+- Definir cenário, perfil de carga representativo, volume de dados sintéticos, concorrência ou taxa de chegada, duração, aquecimento, ambiente, recursos e dependências. Distinguir carga esperada, pico, estresse até o limite e resistência prolongada conforme necessidade.
+- Estabelecer critérios mensuráveis antes da execução, como latência p95/p99, vazão, taxa de erros e saturação de recursos. Comparar somente resultados de condições equivalentes; registrar variação entre execuções e limitações do ambiente.
+- Começar com baseline e limites proporcionais aos objetivos do sistema. Executar verificações leves de regressão em PRs quando viável; reservar cargas representativas e testes prolongados para ambiente isolado, execução periódica ou pré-release conforme criticidade.
+- Usar ferramentas como k6, Apache JMeter ou Locust para simulação de carga; para benchmarks específicos, selecionar ferramenta compatível com o runtime. Não impor um gerador ou limiar universal.
+- Registrar parâmetros, versão, commit, métricas, erros, saturação, resultado e critérios de interrupção. Limitar carga e efeitos ao ambiente autorizado, monitorar durante a execução e limpar dados e recursos. Não realizar testes de carga em produção.
+
+Exemplo fictício, não uma meta universal: para uma API de catálogo com objetivo de latência definido pelo projeto, medir percentis, taxa de erros e vazão sob o perfil de tráfego acordado; reprovar se violar os limites ou se o gerador não conseguir sustentar o perfil previsto. Os valores, dimensionamento e configurações detalhadas pertencem ao projeto e aos perfis especializados.
+
 ## Design dos testes
 
 - Nomear casos pelo comportamento, situação e resultado esperado. Usar organização clara, como Arrange–Act–Assert ou Given–When–Then, sem impor uma sintaxe a todas as ferramentas.
@@ -104,6 +116,17 @@ Não há percentual universal de cobertura. Definir limiares, se adotados, com b
 
 Exemplo fictício: um módulo de conversão pode ter todas as linhas exercitadas, mas a regra de arredondamento para valores de fronteira ainda não estar testada. Acrescentar os cenários e asserções relevantes é mais útil que perseguir uma meta global isolada.
 
+### Mutation testing (opcional)
+
+Introduzir alterações artificiais controladas no código para verificar se a suíte detecta a mudança de comportamento. Um mutante sobrevivente é um candidato a lacuna de teste, não prova automática de defeito: pode ser equivalente ao comportamento original, estar fora do escopo relevante ou exigir investigação.
+
+Priorizar regras de negócio críticas, cálculos, invariantes e código com cobertura aparentemente alta, mas baixa confiança nas asserções. Adotar quando a suíte já for razoavelmente estável, rápida e reproduzível, e o benefício superar o custo de execução e triagem.
+
+- Começar em escopo pequeno, em modo advisory; analisar mutantes sobreviventes, sem cobertura, equivalentes e erros de execução conforme categorias da ferramenta. Não confundir timeout ou falha técnica com teste que detectou o mutante.
+- Registrar versão, operadores de mutação, escopo, critérios e resultados; evoluir para gate incremental apenas quando as medições forem estáveis e as exceções justificadas. Não impor índice universal de mutação nem alterar testes apenas para elevar a métrica.
+- Executar mutações em ambiente isolado e descartar alterações artificiais; nunca integrar ou publicar mutantes. Reservar execuções completas de maior custo para a frequência adequada ao risco.
+- Exemplos de ferramentas: StrykerJS (JavaScript/TypeScript), PIT (Java/JVM; verificar suporte a linguagens, compilador e plugins), mutmut (Python). Em Android/Kotlin, avaliar compatibilidade com a variante e o runner antes de adotar uma ferramenta JVM; não presumir cobertura de testes instrumentados.
+
 ## Testes instáveis (flaky tests)
 
 Um teste instável alterna entre aprovação e falha sem mudança pertinente no código ou nas condições pretendidas. Investigar causas no teste, aplicação, dados, concorrência, dependências, ambiente ou infraestrutura; não presumir que o defeito está no teste.
@@ -140,8 +163,10 @@ Exemplos ilustrativos, não exaustivos nem obrigatórios. Escolher versões comp
 | --- | --- | --- |
 | JavaScript / TypeScript | Vitest ou Jest; Testing Library quando pertinente | Playwright para jornadas web; cobertura do runner compatível |
 | Java / JVM | JUnit; doubles quando necessários | Testcontainers para dependências isoladas; JaCoCo para cobertura JVM |
-| Android / Kotlin | Testes locais JUnit e testes de componentes conforme stack | Testes instrumentados em dispositivo/emulador, ferramentas de UI e cobertura compatíveis com variantes |
-| Python | pytest ou unittest | pytest com fixtures e dependências isoladas; coverage.py para cobertura |
+| Android / Kotlin | Testes locais JUnit e testes de componentes conforme stack | Testes instrumentados em dispositivo/emulador; Espresso ou Compose UI Test conforme stack; JaCoCo via Android Gradle Plugin conforme suporte da variante |
+| Python | pytest ou unittest | pytest com fixtures e dependências isoladas; Playwright para Python em E2E web, quando aplicável; coverage.py para cobertura |
+
+No Android, distinguir cobertura de testes locais JVM e instrumentados em dispositivo; configurar a variante e a coleta conforme versão do Android Gradle Plugin. Não presumir que um relatório local inclua testes instrumentados, nem somar percentuais sem verificar a compatibilidade dos dados. Em Python, Playwright é uma opção para jornadas web; para CLI ou serviços sem navegador, executar o artefato ou serviço pelas fronteiras públicas adequadas. A matriz não pretende enumerar todas as opções de E2E, cobertura ou combinações de plataforma.
 
 Para contratos entre serviços, considerar Pact ou verificação de schema e compatibilidade apropriada ao protocolo. As ferramentas não substituem a definição de cenários nem são equivalentes em cobertura. Perfis tecnológicos detalharão configuração e validação de versões.
 
@@ -170,5 +195,15 @@ Documentação oficial das ferramentas exemplificadas e referências conceituais
 - [Python: unittest](https://docs.python.org/3/library/unittest.html) — biblioteca padrão de testes.
 - [coverage.py](https://coverage.readthedocs.io/en/latest/) — cobertura Python.
 - [Pact](https://docs.pact.io/) — testes de contrato.
+- [Grafana k6](https://grafana.com/docs/k6/latest/) — testes de carga e thresholds.
+- [Apache JMeter](https://jmeter.apache.org/) — testes de desempenho e carga.
+- [Locust](https://docs.locust.io/en/stable/) — simulação de carga em Python.
+- [StrykerJS](https://stryker-mutator.io/docs/stryker-js/introduction/) — mutation testing JavaScript/TypeScript.
+- [PIT](https://pitest.org/) — mutation testing JVM.
+- [mutmut](https://mutmut.readthedocs.io/en/latest/) — mutation testing Python.
+- [Android: relatórios de cobertura](https://developer.android.com/studio/test/coverage-report) — coleta de cobertura de testes Android conforme suporte do plugin.
+- [Android: Espresso](https://developer.android.com/training/testing/espresso) — testes de UI baseados em Views.
+- [Android: testes no Compose](https://developer.android.com/develop/ui/compose/testing) — testes de UI Compose.
+- [Playwright para Python](https://playwright.dev/python/docs/intro) — automação de jornadas web em Python.
 
 Voltar ao [catálogo de padrões](README.md).

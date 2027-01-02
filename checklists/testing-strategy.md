@@ -18,6 +18,8 @@ Roteiro de adoção ou auditoria do [padrão de estratégia de testes](../standa
 | [ ] Cenários transversais | Autorização, concorrência, idempotência, acessibilidade ou desempenho | Conforme riscos |
 | [ ] Dados e ambientes | Fixtures sintéticas, isolamento, permissões e limpeza | Todos os testes aplicáveis |
 | [ ] Cobertura | Métricas, escopo, exclusões, baseline e política justificada | Quando adotada |
+| [ ] Desempenho e carga | Perfil, ambiente autorizado, métricas, limites, baseline e relatório | Conforme requisitos não funcionais |
+| [ ] Mutation testing | Escopo, operadores, resultados e triagem de sobreviventes | Quando benefício justificar custo |
 | [ ] Instabilidade | Falhas preservadas, diagnóstico, quarentena controlada e prazo | Quando houver instabilidade |
 | [ ] Execução e CI | Comandos, commit, suítes esperadas e resultados completos | Controles automatizados |
 | [ ] Evidências e exceções | Relatórios, limitações, decisões aprovadas e responsáveis | Todos |

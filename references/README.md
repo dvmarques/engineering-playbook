@@ -38,6 +38,16 @@ Catálogo de fontes públicas e decisões técnicas genéricas. Referências nã
 - [Python: unittest](https://docs.python.org/3/library/unittest.html) — testes na biblioteca padrão.
 - [coverage.py](https://coverage.readthedocs.io/en/latest/) — cobertura Python.
 - [Pact](https://docs.pact.io/) — testes de contrato.
+- [Grafana k6](https://grafana.com/docs/k6/latest/) — testes de carga e thresholds.
+- [Apache JMeter](https://jmeter.apache.org/) — testes de desempenho.
+- [Locust](https://docs.locust.io/en/stable/) — simulação de carga.
+- [StrykerJS](https://stryker-mutator.io/docs/stryker-js/introduction/) — mutation testing JavaScript/TypeScript.
+- [PIT](https://pitest.org/) — mutation testing JVM.
+- [mutmut](https://mutmut.readthedocs.io/en/latest/) — mutation testing Python.
+- [Android: relatórios de cobertura](https://developer.android.com/studio/test/coverage-report) — cobertura Android.
+- [Android: Espresso](https://developer.android.com/training/testing/espresso) — testes de UI Views.
+- [Android: testes no Compose](https://developer.android.com/develop/ui/compose/testing) — testes de UI Compose.
+- [Playwright para Python](https://playwright.dev/python/docs/intro) — E2E web.
 - [Semantic Versioning](https://semver.org/) — convenção de versionamento.
 
 Ao acrescentar uma referência, registre finalidade, versão ou data quando relevante e eventuais limitações. Não inclua referências privadas nem dados capazes de identificar experiências profissionais de origem.
