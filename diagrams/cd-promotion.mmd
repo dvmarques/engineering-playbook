@@ -1,0 +1,13 @@
+flowchart TD
+    A["Candidato aprovado"] --> B["Produzir ou recuperar artefato validado"]
+    B --> C["Verificar identidade e proveniência"]
+    C --> D{"Autorização para o ambiente?"}
+    D -->|Não| E["Aguardar decisão"]
+    E --> D
+    D -->|Sim| F["Promover o mesmo artefato"]
+    F --> G["Validar saúde e comportamento"]
+    G --> H{"Critérios atendidos?"}
+    H -->|Sim| I["Registrar entrega e monitorar"]
+    H -->|Não| J["Interromper avanço e avaliar recuperação"]
+    J --> K["Rollback ou correção autorizada"]
+    K --> L["Revalidar e registrar incidente"]
