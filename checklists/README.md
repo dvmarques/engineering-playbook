@@ -14,5 +14,6 @@ Cada item deve indicar o requisito correspondente, a evidência esperada e a con
 - [CI/CD e quality gates](ci-cd.md) — execução, evidências, promoção e recuperação.
 - [Gestão de releases e versionamento](release-management.md) — preparação, publicação, hotfix e recuperação.
 - [Observabilidade de software](observability.md) — instrumentação, sinais, alertas e auditoria.
+- [SDD e decisões arquiteturais](spec-driven-development.md) — classificação, rastreabilidade, consolidação e ADRs.
 
 Consulte os [padrões](../standards/README.md) e o [índice geral](../README.md).
