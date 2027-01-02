@@ -49,9 +49,11 @@ Inventariar dependências diretas, transitivas, build, testes, runtime, ferramen
 | .NET | Gerenciamento central de versões quando aplicável; packages.lock.json e restauração em modo bloqueado quando configurados |
 | Go | go.mod e go.sum; conferir grafo e versão selecionada, diretivas replace e plataforma; go.sum verifica conteúdo, não é lockfile tradicional |
 | Rust | Cargo.lock conforme política e tipo de projeto; build com --locked; conferir features e alvos |
+| Ruby/Bundler | Gemfile e Gemfile.lock conforme política; bundle install em modo frozen/deployment para aplicações; conferir versão Ruby, plataformas e grupos |
+| PHP/Composer | composer.json e composer.lock conforme política; composer install com lockfile validado; conferir versão PHP, extensões, plataforma, plugins e scripts |
 | Imagens e automações | Digest de imagem e SHA completo de ações de terceiros quando possível; manter referência da versão humana e mecanismo de atualização |
 
-As opções são ilustrativas, não exaustivas. Conferir a documentação da versão adotada. Catálogos e BOMs centralizam ou influenciam versões; não presumir que substituem verificação do grafo ou garantem compatibilidade de todos os componentes.
+As opções são ilustrativas, não exaustivas. A matriz contempla os ecossistemas exemplificados no padrão de compliance e SBOM; perfis tecnológicos detalharão suas configurações. Conferir a documentação da versão adotada. Em Ruby e PHP, validar a consistência entre manifesto e lockfile antes de instalar; para bibliotecas, o lockfile de desenvolvimento não determina a resolução do consumidor. Em Composer, verificar também requisitos da plataforma real; não usar a opção de ignorá-los como solução de incompatibilidade. Catálogos e BOMs centralizam ou influenciam versões; não presumir que substituem verificação do grafo ou garantem compatibilidade de todos os componentes.
 
 ### Dependências transitivas e overrides
 
@@ -104,6 +106,8 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
     labels:
       - dependencies
     groups:
@@ -116,7 +120,7 @@ updates:
           - patch
 ```
 
-O grupo acima se restringe a atualizações de versão minor/patch da família exemplificada; majors continuam sujeitas à revisão específica. Conferir o comportamento das atualizações de segurança e as opções aplicáveis na versão/documentação da plataforma. A label deve existir ou ser adaptada ao projeto. Nenhum ecossistema é habilitado por este exemplo no repositório de documentação.
+O grupo acima se restringe a atualizações de versão minor/patch da família exemplificada; majors continuam sujeitas à revisão específica. O cooldown de sete dias é ilustrativo e se aplica às atualizações de versão, não às atualizações de segurança do Dependabot. A cadência semanal continua independente da idade mínima de uma release. Conferir suporte ao cooldown, tratamento de transitivas, registros e configuração separada das atualizações de segurança na plataforma. A label deve existir ou ser adaptada ao projeto. Nenhum ecossistema é habilitado por este exemplo no repositório de documentação.
 
 #### Renovate (exemplo npm)
 
@@ -128,6 +132,8 @@ Arquivo a adaptar: `renovate.json`.
   "enabledManagers": ["npm"],
   "automerge": false,
   "prConcurrentLimit": 5,
+  "minimumReleaseAge": "7 days",
+  "internalChecksFilter": "strict",
   "labels": ["dependencies"],
   "packageRules": [
     {
@@ -140,7 +146,9 @@ Arquivo a adaptar: `renovate.json`.
 }
 ```
 
-O exemplo limita escopo e agrupa mudanças relacionadas; definir janela de execução e base branches conforme instalação e política. Validar a configuração com a ferramenta na versão adotada e observar uma execução sem integração automática antes de habilitar o serviço. Renovate e Dependabot não substituem critérios de compatibilidade, segurança ou aprovação.
+O exemplo limita escopo, agrupa mudanças relacionadas e aplica idade mínima ilustrativa de sete dias às atualizações rotineiras, com filtro estrito para versões ainda não elegíveis. Atualizações de segurança identificadas pelo Renovate ignoram a verificação de minimumReleaseAge do bot; a detecção de vulnerabilidades precisa estar configurada e disponível. Restrições próprias do gerenciador de pacotes podem continuar impedindo a resolução da versão corretiva; tratar falhas e exceções por risco, sem desativar indiscriminadamente os controles. Definir janela de execução e base branches conforme instalação e política. Validar a configuração com a ferramenta na versão adotada e observar uma execução sem integração automática antes de habilitar o serviço. Renovate e Dependabot não substituem critérios de compatibilidade, segurança ou aprovação.
+
+A idade mínima não comprova integridade, autenticidade ou ausência de código malicioso. Verificar suporte a timestamps, comportamento diante de metadados ausentes, regeneração de lockfiles, atualizações transitivas e integração com o gerenciador de pacotes. A configuração do bot, isoladamente, não garante a mesma proteção para upgrades manuais nem para todas as dependências indiretas. Validar a política com casos de release recente, versão elegível, timestamp ausente e correção urgente; quando houver impedimento, registrar evidência e decidir de forma autorizada.
 
 Não liberar automerge indiscriminadamente. Somente considerar integração automática quando explicitamente autorizada, com regra de baixo risco, proteção de branch, checks obrigatórios completos, política de segurança/licença atendida e rastreabilidade; excluir mudanças críticas, incompatíveis ou com evidências inconclusivas. Não usar tokens privilegiados para contornar gates.
 
@@ -194,5 +202,9 @@ Usar o [checklist de gestão de dependências](../checklists/dependency-manageme
 - [Maven: POM Reference](https://maven.apache.org/pom.html) — gerenciamento e resolução.
 - [Gradle: dependency locking](https://docs.gradle.org/current/userguide/dependency_locking.html) — versões resolvidas.
 - [Gradle: catálogos e plataformas](https://docs.gradle.org/current/userguide/centralizing_catalog_platform.html) — diferença entre declaração e alinhamento.
+- [Bundler: gestão de dependências](https://bundler.io/guides/bundler_workflow.html) — resolução, lockfile e instalação.
+- [Composer: uso básico](https://getcomposer.org/doc/01-basic-usage.md) — instalação, atualização e lockfile.
+- [Composer: bibliotecas](https://getcomposer.org/doc/02-libraries.md) — resolução pelo consumidor e validação de intervalos.
+- [Dependabot: otimização de PRs](https://docs.github.com/en/code-security/tutorials/secure-your-dependencies/optimizing-pr-creation-version-updates) — cooldown e comportamento de atualizações de segurança.
 
 Voltar ao [catálogo de padrões](README.md).

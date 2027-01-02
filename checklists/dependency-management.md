@@ -16,6 +16,7 @@ Roteiro para adoção, revisão de upgrades ou auditoria do [padrão de gestão 
 | [ ] Transitivas e overrides | Grafo antes/depois, motivo, evidência e validade | Quando aplicável |
 | [ ] Agrupamento | Conjunto coerente, escopo e integração atômica quando necessária | Upgrades relacionados |
 | [ ] Automação | Configuração validada, cadência, limite de PRs, responsáveis e gates | Quando adotada |
+| [ ] Idade mínima de release | Regra aprovada, cobertura de timestamps e transitivas, comportamento de updates de segurança e exceções | Quando adotada |
 | [ ] Testes | Build, testes, variantes, contratos e regressões pertinentes | Upgrade |
 | [ ] Segurança | SCA e demais controles, ocorrência resolvida e exceções | Conforme risco |
 | [ ] Licenças | Inventário/SBOM, termos e avisos atualizados | Conforme escopo |
@@ -37,6 +38,9 @@ Registrar componente, ecossistema, origem, versão anterior declarada/resolvida,
 | Vulnerabilidade transitiva | Caminho identificado, correção compatível e ausência da ocorrência no artefato revalidado |
 | Grupo de dependências acopladas | Versões alinhadas, integração conjunta e testes de consumidores |
 | Lockfile inconsistente | Falha de resolução congelada; não aprovar build |
+| Release recente em atualização rotineira | Aguarda idade mínima definida; versão elegível não depende apenas da cadência |
+| Correção de segurança recém-publicada | Fluxo prioritário; verificar bloqueios do gerenciador e tratar exceções autorizadas |
+| Timestamp ausente | Comportamento verificado conforme política; não presumir idade mínima comprovada |
 | PR automática com teste falho | Bloqueio de integração, investigação e evidência preservada |
 | Regressão após integração | Reversão ou correção autorizada, validação e avaliação de segurança |
 

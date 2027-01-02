@@ -95,6 +95,10 @@ Catálogo de fontes públicas e decisões técnicas genéricas. Referências nã
 - [Maven: POM Reference](https://maven.apache.org/pom.html) — gerenciamento e resolução.
 - [Gradle: dependency locking](https://docs.gradle.org/current/userguide/dependency_locking.html) — versões resolvidas.
 - [Gradle: catálogos e plataformas](https://docs.gradle.org/current/userguide/centralizing_catalog_platform.html) — diferença entre declaração e alinhamento.
+- [Bundler: gestão de dependências](https://bundler.io/guides/bundler_workflow.html) — resolução, lockfile e instalação.
+- [Composer: uso básico](https://getcomposer.org/doc/01-basic-usage.md) — instalação, atualização e lockfile.
+- [Composer: bibliotecas](https://getcomposer.org/doc/02-libraries.md) — resolução pelo consumidor e validação de intervalos.
+- [Dependabot: otimização de PRs](https://docs.github.com/en/code-security/tutorials/secure-your-dependencies/optimizing-pr-creation-version-updates) — cooldown e comportamento de atualizações de segurança.
 - [Semantic Versioning](https://semver.org/) — convenção de versionamento.
 
 Ao acrescentar uma referência, registre finalidade, versão ou data quando relevante e eventuais limitações. Não inclua referências privadas nem dados capazes de identificar experiências profissionais de origem.
