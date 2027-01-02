@@ -64,6 +64,10 @@ Catálogo de fontes públicas e decisões técnicas genéricas. Referências nã
 - [pip-audit](https://pypi.org/project/pip-audit/) — análise de dependências Python.
 - [Gitleaks](https://github.com/gitleaks/gitleaks) — detecção de segredos.
 - [GitHub: remoção de dados sensíveis de um repositório](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository) — limites do histórico Git e resposta a exposição.
+- [OWASP MASTG: análise estática automatizada](https://mas.owasp.org/MASTG-TECH-0025/) — escopo e limitações da análise móvel.
+- [OWASP MASTG: MobSF (Android)](https://mas.owasp.org/MASTG/tools/android/MASTG-TOOL-0002/) — inspeção estática de artefatos Android.
+- [ZAP: Automation Framework](https://www.zaproxy.org/docs/automate/automation-framework/) — definição de ambiente e automação de verificações dinâmicas.
+- [Trivy: análise de configuração Terraform](https://trivy.dev/docs/latest/tutorials/misconfiguration/terraform/) — análise de IaC e planos suportados.
 - [Semantic Versioning](https://semver.org/) — convenção de versionamento.
 
 Ao acrescentar uma referência, registre finalidade, versão ou data quando relevante e eventuais limitações. Não inclua referências privadas nem dados capazes de identificar experiências profissionais de origem.

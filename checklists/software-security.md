@@ -12,6 +12,9 @@ Roteiro de adoção e auditoria do [padrão de segurança de software](../standa
 | [ ] SAST | Regras, cobertura, resultados e triagem contextual | Código compatível |
 | [ ] SCA | Identidade de componentes, versões e advisories | Dependências e artefatos |
 | [ ] Segredos | Cobertura de commits/histórico conforme política, relatórios redigidos | Repositórios e artefatos pertinentes |
+| [ ] Segurança móvel | Variante e artefato, regras e limites da inspeção estática | Aplicações móveis |
+| [ ] IaC | Escopo, módulos e valores resolvidos, políticas e relatório | Quando houver infraestrutura declarativa |
+| [ ] DAST | Autorização, escopo, ambiente, cobertura e evidências | Aplicações em execução, conforme risco |
 | [ ] Atualização de bases | Origem, data, versão/snapshot, integridade e tolerância | Scanners dependentes de bases |
 | [ ] PR e varredura completa | Frequência, escopo, SHA e controles de completude | Controles automatizados |
 | [ ] Priorização | Severidade, exposição, risco, responsável e prazo | Achados aplicáveis |

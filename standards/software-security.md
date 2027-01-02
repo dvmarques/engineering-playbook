@@ -30,12 +30,23 @@ Avaliar suporte real a linguagens, frameworks, módulos, manifestos, lockfiles, 
 | Controle | Exemplos | Critério de aplicação |
 | --- | --- | --- |
 | SAST | Semgrep, CodeQL | Regras adequadas à linguagem; cobertura de análise conforme edição e modo de build |
+| Análise estática Android (complementar) | MobSF; SAST de Java/Kotlin compatível | Inspeção do pacote APK, manifesto, recursos e código disponível; verificar variantes e limites de análise |
 | SCA | OWASP Dependency-Check, OSV-Scanner, Trivy | Identificação de componentes e advisories conforme ecossistema e alvo |
 | SCA por ecossistema | npm audit, pip-audit | Dependências resolvidas e fontes suportadas; verificar escopo e limitações |
 | Segredos | Gitleaks, secret scanning da plataforma Git quando disponível | Regras, histórico alcançável, proteção no push e tratamento seguro dos resultados |
-| Imagens e configuração | Trivy ou scanner equivalente | Analisar o artefato efetivamente distribuído, identificado por digest quando disponível |
+| Imagens | Trivy ou scanner equivalente | Analisar o artefato efetivamente distribuído, identificado por digest quando disponível |
+| IaC (Infrastructure as Code) | Trivy misconfiguration | Configurações suportadas, como Terraform, Dockerfile, Kubernetes e Helm; verificar módulos e valores resolvidos |
+| DAST (Dynamic Application Security Testing) | ZAP para aplicações web e APIs | Alvo em execução, escopo e autorização explícitos; avaliar autenticação, cobertura e efeitos |
 
 A matriz é ilustrativa, não uma homologação de versões ou combinação obrigatória. Ferramentas podem cobrir vários controles; evitar duplicação sem ganho de cobertura e preservar a origem de cada achado. Configurar regras, entradas e escopos conforme documentação da versão adotada. Não executar scanners com credenciais ou acesso de escrita desnecessários. Avaliar a autorização antes de enviar código, dependências ou relatórios a um serviço externo.
+
+### Controles especializados por contexto
+
+- **Android e outras aplicações móveis:** combinar SAST compatível com as linguagens do projeto e inspeção do artefato distribuído. MobSF é uma opção de análise estática de APK; avaliar manifesto, permissões, armazenamento, configurações de rede, componentes exportados e bibliotecas. Registrar variante, versão e identidade do artefato. Regras de código-fonte e inspeção do pacote são complementares; nenhuma delas comprova o comportamento em runtime. Usar OWASP MAS/MASTG como referência para selecionar verificações específicas e testes dinâmicos autorizados.
+- **IaC:** analisar definições e, quando pertinente e suportado, planos ou manifests renderizados antes da integração ou disponibilização. Verificar cobertura de módulos, parâmetros e políticas, incluindo valores não resolvidos. O relatório estático não representa necessariamente a configuração efetiva do ambiente implantado; avaliar divergências por controles apropriados e autorizados. Não executar apply ou alterar infraestrutura como efeito do scanner.
+- **DAST:** avaliar interfaces e comportamento de uma aplicação em execução, em ambiente isolado e expressamente autorizado. Definir alvos permitidos, fluxos autenticados, limites de carga, dados sintéticos, exclusões, responsabilidade e critérios de interrupção. ZAP é uma alternativa para web e APIs; distinguir observação passiva de verificações ativas, que podem produzir efeitos. Não executar varreduras ativas em produção ou terceiros sem autorização específica e avaliação de impacto. Registrar versão do alvo, cobertura real e limitações; ausência de achados não demonstra cobertura de todos os caminhos nem substitui SAST, SCA ou revisão de regras de negócio.
+
+A seleção acima é ilustrativa. SAST, SCA e segredos são o foco deste padrão; a configuração executável, regras especializadas de segurança móvel, planos de testes dinâmicos e políticas IaC específicas serão detalhados nos perfis tecnológicos ou padrões especializados conforme necessidade. Não declarar esses controles implantados apenas pela menção de uma ferramenta.
 
 ## Escopo e frequência de execução
 
@@ -174,5 +185,9 @@ Fontes oficiais e conceituais para escolha, configuração e interpretação; co
 - [pip-audit](https://pypi.org/project/pip-audit/) — análise de dependências Python.
 - [Gitleaks](https://github.com/gitleaks/gitleaks) — detecção de segredos.
 - [GitHub: remoção de dados sensíveis de um repositório](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository) — limites do histórico Git e resposta a exposição.
+- [OWASP MASTG: análise estática automatizada](https://mas.owasp.org/MASTG-TECH-0025/) — escopo e limitações da análise móvel.
+- [OWASP MASTG: MobSF (Android)](https://mas.owasp.org/MASTG/tools/android/MASTG-TOOL-0002/) — inspeção estática de artefatos Android.
+- [ZAP: Automation Framework](https://www.zaproxy.org/docs/automate/automation-framework/) — definição de ambiente e automação de verificações dinâmicas.
+- [Trivy: análise de configuração Terraform](https://trivy.dev/docs/latest/tutorials/misconfiguration/terraform/) — análise de IaC e planos suportados.
 
 Voltar ao [catálogo de padrões](README.md).
