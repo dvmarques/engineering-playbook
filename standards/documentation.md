@@ -44,7 +44,7 @@ O autor envia a fonte e a imagem; a CI informa o resultado e o revisor devolve s
 
 - A fonte `.mmd` é a referência de edição. Não editar o SVG gerado manualmente. Gerar novamente quando a fonte, a configuração ou a versão do renderizador mudar.
 - Usar texto alternativo significativo, legenda ou explicação textual adjacente quando necessário. Não depender exclusivamente de cor para comunicar estados.
-- Preferir SVG com fundo legível em temas claro e escuro, sem recursos remotos; evitar HTML incorporado quando possível. Validar visualmente em tela estreita. Se algum cliente não suportar SVG, fornecer alternativa PNG quando necessário ou indicar a visualização web; a descrição textual continua disponível.
+- Preferir SVG com contraste legível em temas claro e escuro, sem recursos remotos; evitar HTML incorporado quando possível. Um fundo branco fixo é aceitável quando preserva legibilidade e portabilidade; adaptação automática ao tema é opcional. Validar visualmente em tela estreita. Se algum cliente não suportar SVG, fornecer alternativa PNG quando necessário ou indicar a visualização web; a descrição textual continua disponível.
 - Manter o material original e a representação visual no mesmo commit. Não gerar imagens por serviços que enviem material privado a terceiros.
 - Usar imagens externas apenas quando necessárias, com fonte, autorização e licença adequadas. Não reproduzir diagramas de terceiros sem direitos de publicação.
 

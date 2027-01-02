@@ -26,6 +26,8 @@ A adoção deve ser incremental e proporcional ao risco. O playbook não altera 
 | [skills/](skills/README.md) | Instruções reutilizáveis para agentes de IA |
 | [checklists/](checklists/README.md) | Roteiros de implantação, revisão e auditoria |
 | [references/](references/README.md) | Referências públicas e decisões genéricas |
+| [diagrams/](diagrams/README.md) | Fontes editáveis e imagens geradas dos diagramas |
+| [tools/](tools/README.md) | Ferramentas de geração e validação do repositório |
 
 ## Níveis de aplicação
 

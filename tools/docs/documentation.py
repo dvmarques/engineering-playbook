@@ -18,8 +18,28 @@ LINK = re.compile(r"!?\[[^\]\n]+\]\(([^\s)]+)(?:\s+\"[^\"]*\")?\)")
 FENCE = re.compile(r"^\s*\x60{3,}.*$")
 
 
+CSS_URL = re.compile(r"\burl\s*\(\s*(?:\"([^\"]*)\"|'([^']*)'|([^)]*))\s*\)", re.IGNORECASE)
+LOCAL_FRAGMENT = re.compile(r"#[A-Za-z0-9_.:-]+")
+CSS_COMMENT = re.compile(r"/\*.*?\*/", re.DOTALL)
+
+
+def validate_css(value, path):
+    """Aceita referências URL apenas a fragmentos locais do próprio SVG."""
+    # A saída esperada do renderizador não depende de escapes CSS.
+    # Rejeitá-los evita que nomes de funções e at-rules sejam ofuscados.
+    css = CSS_COMMENT.sub("", value)
+    if "\\" in css or "/*" in css or re.search(r"@\s*import\b", css, re.IGNORECASE):
+        raise ValueError(f"CSS não permitido em {path.name}: escape, comentário incompleto ou import")
+    for match in CSS_URL.finditer(css):
+        target = next(group for group in match.groups() if group is not None).strip()
+        if not LOCAL_FRAGMENT.fullmatch(target):
+            raise ValueError(f"URL não local em {path.name}: {target}")
+    if re.search(r"\burl\s*\(", CSS_URL.sub("", css), re.IGNORECASE):
+        raise ValueError(f"URL CSS inválida em {path.name}")
+
+
 def validate_svg(path):
-    """Rejeita XML inválido, elementos ativos e referências remotas."""
+    """Valida o subconjunto de SVG esperado da geração local; não é sanitizador geral."""
     root = ET.parse(path).getroot()
     if root.tag.rsplit("}", 1)[-1] != "svg" or not root.attrib.get("viewBox"):
         raise ValueError(f"SVG inválido: {path.name}")
@@ -27,10 +47,15 @@ def validate_svg(path):
         name = element.tag.rsplit("}", 1)[-1]
         if name in {"script", "foreignObject"}:
             raise ValueError(f"Elemento não permitido em {path.name}: {name}")
+        if name == "style":
+            validate_css("".join(element.itertext()), path)
         for key, value in element.attrib.items():
             attr = key.rsplit("}", 1)[-1].lower()
-            if attr.startswith("on") or (attr in {"href", "src"} and not value.startswith("#")):
+            if attr.startswith("on") or (attr in {"href", "src"} and not LOCAL_FRAGMENT.fullmatch(value)):
                 raise ValueError(f"Referência ativa ou externa em {path.name}: {attr}")
+            # CSS inline e atributos de apresentação podem conter url().
+            if attr == "style" or attr in {"fill", "stroke", "filter", "mask", "clip-path", "marker", "marker-start", "marker-mid", "marker-end", "cursor"}:
+                validate_css(value, path)
 
 
 def render(source, output):
