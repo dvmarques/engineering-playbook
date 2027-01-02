@@ -10,5 +10,6 @@ Cada item deve indicar o requisito correspondente, a evidência esperada e a con
 - [Estratégia de testes e cobertura](testing-strategy.md) — roteiro de adoção, auditoria e catálogo de cenários.
 - [Segurança de software](software-security.md) — implantação, auditoria e registro de achados.
 - [Compliance de licenças e SBOM](license-compliance.md) — inventário, política, evidências e auditoria de distribuição.
+- [Gestão e atualização de dependências](dependency-management.md) — adoção, revisão de upgrades e evidências.
 
 Consulte os [padrões](../standards/README.md) e o [índice geral](../README.md).

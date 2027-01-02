@@ -14,7 +14,8 @@ Cada padrão deve descrever objetivo, aplicabilidade, nível de exigência (obri
 | [Estratégia de testes e cobertura](testing-strategy.md) | Recomendado; controles obrigatórios quando adotados | Documentado |
 | [Segurança de software: SAST, SCA e segredos](software-security.md) | Recomendado; controles obrigatórios quando adotados | Documentado |
 | [Compliance de licenças e SBOM](license-compliance.md) | Recomendado; controles obrigatórios quando adotados | Documentado |
+| [Gestão e atualização de dependências](dependency-management.md) | Recomendado; controles obrigatórios quando adotados | Documentado |
 
-Os demais temas estão no [roadmap de issues](https://github.com/dvmarques/engineering-playbook/issues): dependências, CI/CD, releases, observabilidade e especificações.
+Os demais temas estão no [roadmap de issues](https://github.com/dvmarques/engineering-playbook/issues): CI/CD, releases, observabilidade e especificações.
 
 As [políticas](../policies/README.md) detalham critérios de decisão; os [perfis](../profiles/README.md) explicam a aplicação por tecnologia. Consulte o [índice geral](../README.md).
