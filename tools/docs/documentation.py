@@ -12,7 +12,8 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[2]
 DIAGRAMS = ROOT / "diagrams"
 CONFIG = ROOT / "tools/docs/mermaid.json"
-IMAGE = "minlag/mermaid-cli:12.2.0"
+# Mermaid CLI 12.0.1, imagem oficial linux/amd64 fixada por digest.
+IMAGE = "minlag/mermaid-cli@sha256:ecf9db4680b863c12754926f01f91c0b405e6be364d32c7320be9787be0d81a1"
 LINK = re.compile(r"!?\[[^\]\n]+\]\(([^\s)]+)(?:\s+\"[^\"]*\")?\)")
 FENCE = re.compile(r"^\s*\x60{3,}.*$")
 
