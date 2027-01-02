@@ -14,5 +14,6 @@ Histórico das mudanças relevantes do Engineering Playbook. As entradas em **N�
 - Padrão de estratégia de testes e cobertura, níveis por risco, tratamento de instabilidade, segurança de dados de teste e checklist de cenários críticos (#5).
 - Padrão de segurança de software: SAST, SCA, segredos, triagem por risco, baselines, gates, fluxo Mermaid e checklist de auditoria (#6).
 - Padrão de compliance de licenças e SBOM, modelo de política contextual, expressões SPDX, inventário, atribuições, exceções e checklist de auditoria (#7).
+- Padrão de gestão e atualização de dependências, versões estáveis compatíveis, resolução reproduzível, automação ilustrativa, rollback e checklist de validação (#8).
 
 Nenhuma versão publicada até o momento.
