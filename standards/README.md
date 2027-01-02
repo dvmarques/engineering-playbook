@@ -6,6 +6,10 @@ Cada padrão deve descrever objetivo, aplicabilidade, nível de exigência (obri
 
 ## Catálogo
 
-Em construção. Os primeiros temas estão no [roadmap de issues](https://github.com/dvmarques/engineering-playbook/issues): governança Git, documentação, qualidade, testes, segurança, dependências, CI/CD, releases, observabilidade e especificações.
+| Padrão | Nível | Maturidade |
+| --- | --- | --- |
+| [Governança Git e fluxo de branches](git-workflow.md) | Recomendado; controles comuns obrigatórios quando adotados | Documentado |
+
+Os demais temas estão no [roadmap de issues](https://github.com/dvmarques/engineering-playbook/issues): documentação, qualidade, testes, segurança, dependências, CI/CD, releases, observabilidade e especificações.
 
 As [políticas](../policies/README.md) detalham critérios de decisão; os [perfis](../profiles/README.md) explicam a aplicação por tecnologia. Consulte o [índice geral](../README.md).

@@ -24,7 +24,7 @@ flowchart LR
 
 Por padrão, o assignee de issues e PRs é `dvmarques`, salvo orientação explícita em contrário. As labels devem refletir o domínio e a natureza da entrega; mantenha as já pertinentes e confira os metadados após a criação.
 
-O repositório usa GitHub Flow: não há branch develop. A futura documentação de governança Git apresentará também outros modelos, de acordo com as necessidades do projeto.
+O repositório usa GitHub Flow: não há branch develop. O [padrão de governança Git](standards/git-workflow.md) descreve também GitFlow e critérios de escolha conforme as necessidades do projeto.
 
 ## Conteúdo de um padrão
 
