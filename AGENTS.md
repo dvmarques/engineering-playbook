@@ -17,7 +17,7 @@ Manter um catálogo público de padrões reutilizáveis de engenharia de softwar
 
 A [política de confidencialidade](policies/confidentiality.md) se aplica a todos os artefatos, inclusive issues, PRs, commits, exemplos, logs, diagramas, referências e histórico Git.
 
-Não publique nomes de organizações ou projetos privados, identificadores internos, infraestrutura real, dados de clientes, credenciais, código proprietário ou material sem autorização. Não consulte ou importe fontes privadas para compor este repositório. Use conhecimento genérico, exemplos fictícios e fontes públicas autorizadas. Na dúvida, omita o conteúdo até esclarecimento.
+Não publique nomes de organizações ou projetos privados, identificadores internos, infraestrutura real, dados de clientes, credenciais, código proprietário ou material sem autorização. Fontes privadas podem ser consultadas quando houver autorização e a finalidade for extrair conhecimento técnico generalizável. Não publique, cite ou identifique a organização, o projeto ou a fonte privada, direta ou indiretamente, nem importe seus ativos. Redija conteúdo original e genérico, com exemplos fictícios e referências públicas independentes quando pertinentes. Na dúvida sobre autorização, direitos ou possibilidade de identificação, omita o conteúdo até esclarecimento.
 
 ## Fluxo de trabalho deste repositório
 

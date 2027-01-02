@@ -15,7 +15,7 @@ Permitir a disseminação de conhecimento técnico genérico sem divulgar inform
 - Utilizar exemplos fictícios e identificadores genéricos. Não reutilizar topologias, configurações, dados ou combinações de detalhes que permitam identificar ambientes reais.
 - Não mencionar organizações, projetos, repositórios, tickets, pessoas, ambientes, domínios ou processos internos de terceiros quando não forem referências públicas pertinentes e autorizadas. A origem de experiências profissionais privadas não deve ser identificada, mesmo de forma indireta.
 - Não copiar código proprietário, documentos internos, relatórios, logs, credenciais, dados pessoais, segredos ou informações contratuais.
-- Não consultar fontes privadas para gerar conteúdo destinado a este catálogo. Conhecimento geral pode ser sintetizado de forma original, sem transportar ativos privados.
+- Permitir a consulta a fontes privadas somente dentro do escopo autorizado e para extrair conceitos e práticas técnicas generalizáveis. Não citar, mencionar, vincular ou identificar a organização, o projeto ou a fonte privada consultada, direta ou indiretamente. Produzir síntese original e exemplos fictícios, sem transportar ativos privados; utilizar referências públicas independentes quando pertinentes. A autorização de consulta não equivale a autorização de divulgação.
 - Aplicar a mesma revisão a arquivos, exemplos, diagramas, imagens, histórico Git, mensagens de commit, issues, PRs, comentários, artefatos e saídas de automação.
 
 ## Verificação antes de publicar

@@ -43,4 +43,4 @@ Inclua título, objetivo, contexto de aplicação, nível de exigência, requisi
 
 ## Direitos de publicação
 
-Envie apenas material que você tenha autorização para publicar. Cite referências públicas sem copiar material protegido de forma indevida. A [decisão sobre a licença](policies/publication-license.md) ainda está pendente; não presuma permissão de redistribuição deste conteúdo.
+Envie apenas material que você tenha autorização para publicar. Consultas autorizadas a fontes privadas podem orientar a síntese de conhecimento genérico, mas a organização, o projeto e a fonte consultada não podem ser citados ou identificados. Cite apenas referências públicas pertinentes, sem copiar material protegido de forma indevida. A [decisão sobre a licença](policies/publication-license.md) ainda está pendente; não presuma permissão de redistribuição deste conteúdo.
