@@ -1,21 +1,14 @@
-MIT License
+# Licenciamento do Engineering Playbook
 
 Copyright (c) 2027 dvmarques
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+O conteúdo original deste repositório é distribuído conforme sua natureza:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+- Documentação, padrões, políticas, diagramas, checklists, textos de skills e modelos de documentos: Creative Commons Attribution 4.0 International (CC BY 4.0). Texto integral: LICENSES/CC-BY-4.0.txt. Termos oficiais: https://creativecommons.org/licenses/by/4.0/
+- Código, scripts, workflows, configurações executáveis e exemplos de código (inclusive quando incorporados em documentos): MIT. Texto integral: LICENSES/MIT.txt.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Arquivos mistos seguem a licença de cada componente: texto explicativo e diagramas sob CC BY 4.0; trechos de código reutilizáveis sob MIT. Identifique explicitamente a licença quando a natureza do material não for evidente.
+
+Materiais de terceiros seguem seus próprios termos. Preserve seus avisos de autoria e licença. Direitos anteriormente concedidos permanecem sujeitos aos termos da licença sob a qual foram concedidos.
+
+Política de publicação e exemplo de atribuição: policies/publication-license.md.

@@ -36,11 +36,11 @@ Inclua título, objetivo, contexto de aplicação, nível de exigência, requisi
 - [ ] Assignee e labels conferidos na issue e na PR; checklists atualizados.
 - [ ] Nomes técnicos em inglês e conteúdo em português.
 - [ ] Links relativos e índices consistentes.
-- [ ] Exemplos originais ou com autorização adequada e atribuição quando necessária.
+- [ ] Exemplos originais ou com autorização adequada e atribuição quando necessária; escopo CC BY 4.0 e MIT respeitado.
 - [ ] Nenhuma informação privada, credencial, identificador interno ou origem corporativa exposta.
 - [ ] Testes ou verificações realizados e limitações descritas.
 - [ ] Changelog atualizado quando aplicável.
 
 ## Direitos de publicação
 
-Envie apenas material que você tenha autorização para publicar. Consultas autorizadas a fontes privadas podem orientar a síntese de conhecimento genérico, mas a organização, o projeto e a fonte consultada não podem ser citados ou identificados. Cite apenas referências públicas pertinentes, sem copiar material protegido de forma indevida. As contribuições originais devem poder ser disponibilizadas sob a [licença MIT](LICENSE), conforme a [política de publicação](policies/publication-license.md). Preserve os avisos e as licenças aplicáveis a materiais de terceiros; não envie conteúdo incompatível com essas condições.
+Envie apenas material que você tenha autorização para publicar. Consultas autorizadas a fontes privadas podem orientar a síntese de conhecimento genérico, mas a organização, o projeto e a fonte consultada não podem ser citados ou identificados. Cite apenas referências públicas pertinentes, sem copiar material protegido de forma indevida. As contribuições originais devem poder ser disponibilizadas sob [CC BY 4.0](LICENSES/CC-BY-4.0.txt) para documentação e [MIT](LICENSES/MIT.txt) para código e automações, conforme o [escopo das licenças](LICENSE) e a [política de publicação](policies/publication-license.md). Identifique a licença dos materiais mistos quando necessário. Preserve os avisos e as licenças aplicáveis a materiais de terceiros; não envie conteúdo incompatível com essas condições.

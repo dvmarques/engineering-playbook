@@ -12,6 +12,7 @@ Manter um catálogo público de padrões reutilizáveis de engenharia de softwar
 - Separe requisitos gerais, políticas, perfis tecnológicos e implementações. Não transforme uma preferência de ferramenta em obrigação universal.
 - Identifique a aplicabilidade, o nível de exigência, as exceções, a validação e as fontes públicas de cada padrão.
 - Distinga propostas de implementações testadas. Não declare testes, revisões ou aprovações que não ocorreram.
+- Respeite a [política de publicação](policies/publication-license.md): CC BY 4.0 para conteúdo documental e MIT para código e automações. Indique o escopo em materiais mistos quando não for evidente e preserve atribuições e licenças de terceiros.
 
 ## Confidencialidade
 

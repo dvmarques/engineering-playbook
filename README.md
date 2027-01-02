@@ -43,4 +43,9 @@ Em construção. A estrutura inicial não significa que os padrões, perfis e au
 
 Leia [CONTRIBUTING.md](CONTRIBUTING.md), [AGENTS.md](AGENTS.md) e a [política de confidencialidade](policies/confidentiality.md). Este repositório é público; contribuições devem ser adequadas à publicação desde o primeiro commit.
 
-O conteúdo original deste projeto é disponibilizado sob a [licença MIT](LICENSE), conforme a [política de publicação](policies/publication-license.md). Materiais de terceiros permanecem sujeitos aos seus próprios termos.
+## Licenças
+
+- **[CC BY 4.0](LICENSES/CC-BY-4.0.txt):** documentação, padrões, políticas, diagramas, checklists e conteúdo textual das skills.
+- **[MIT](LICENSES/MIT.txt):** código, scripts, workflows, configurações executáveis e exemplos de código, inclusive os incorporados em documentos.
+
+Consulte o [escopo das licenças](LICENSE) e a [política de publicação](policies/publication-license.md) para orientações de atribuição e arquivos mistos. Materiais de terceiros permanecem sujeitos aos seus próprios termos.
