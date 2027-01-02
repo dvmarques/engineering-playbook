@@ -5,6 +5,8 @@ Catálogo de fontes públicas e decisões técnicas genéricas. Referências nã
 ## Fontes iniciais
 
 - [GitHub Flow](https://docs.github.com/en/get-started/using-github/github-flow) — fluxo de contribuição baseado em branches e PRs.
+- [GitFlow — Vincent Driessen](https://nvie.com/posts/a-successful-git-branching-model/) — modelo com linhas estável e de desenvolvimento.
+- [GitHub: proteção de branches](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches) — controles de integração.
 - [Mermaid](https://mermaid.js.org/) — documentação de diagramas em texto.
 - [Semantic Versioning](https://semver.org/) — convenção de versionamento.
 

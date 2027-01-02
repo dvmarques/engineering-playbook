@@ -9,7 +9,7 @@ Este projeto recebe propostas de padrões, políticas, documentação, exemplos 
 3. Crie uma branch temporária a partir de main: `docs/`, `feature/`, `fix/`, `chore/` ou `ci/`, seguida de identificador da issue e descrição curta em inglês.
 4. Implemente somente o escopo acordado. Atualize os índices e o changelog conforme necessário.
 5. Valide a alteração e revise a confidencialidade antes de enviar a branch.
-6. Abra uma PR vinculada à issue, preferencialmente uma PR por issue, com assignee e labels pertinentes. Informe o que mudou, como foi verificado e o que permanece pendente; mantenha os checklists da issue e da PR atualizados.
+6. Abra uma PR vinculada à issue, preferencialmente uma PR por issue, com assignee e labels pertinentes. Informe o que mudou, como foi verificado e o que permanece pendente; registre evidências na PR e valide os checklists finais de aceite da issue e da PR na etapa de fechamento, após revisão e aprovação do mantenedor.
 7. Integre somente após revisão e aprovação, preferindo squash merge. Publique uma versão apenas quando autorizada.
 
 ```mermaid
@@ -24,7 +24,7 @@ flowchart LR
 
 Por padrão, o assignee de issues e PRs é `dvmarques`, salvo orientação explícita em contrário. As labels devem refletir o domínio e a natureza da entrega; mantenha as já pertinentes e confira os metadados após a criação.
 
-O repositório usa GitHub Flow: não há branch develop. A futura documentação de governança Git apresentará também outros modelos, de acordo com as necessidades do projeto.
+O repositório usa GitHub Flow: não há branch develop. O [padrão de governança Git](standards/git-workflow.md) descreve também GitFlow e critérios de escolha conforme as necessidades do projeto.
 
 ## Conteúdo de um padrão
 
