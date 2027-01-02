@@ -8,6 +8,8 @@ Catálogo de fontes públicas e decisões técnicas genéricas. Referências nã
 - [GitFlow — Vincent Driessen](https://nvie.com/posts/a-successful-git-branching-model/) — modelo com linhas estável e de desenvolvimento.
 - [GitHub: proteção de branches](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches) — controles de integração.
 - [Mermaid](https://mermaid.js.org/) — documentação de diagramas em texto.
+- [Mermaid CLI](https://github.com/mermaid-js/mermaid-cli) — geração de imagens a partir de fontes Mermaid.
+- [W3C: imagens informativas](https://www.w3.org/WAI/tutorials/images/informative/) — orientação de acessibilidade.
 - [Semantic Versioning](https://semver.org/) — convenção de versionamento.
 
 Ao acrescentar uma referência, registre finalidade, versão ou data quando relevante e eventuais limitações. Não inclua referências privadas nem dados capazes de identificar experiências profissionais de origem.

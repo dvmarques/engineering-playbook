@@ -1,0 +1,7 @@
+flowchart LR
+    I["Issue"] --> B["Branch a partir de main"]
+    B --> V["Alteração e validação"]
+    V --> P["Pull request"]
+    P --> R{"Aprovada?"}
+    R -->|Não| V
+    R -->|Sim| M["Merge em main"]

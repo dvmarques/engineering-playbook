@@ -1,0 +1,13 @@
+gitGraph
+    commit id: "Base" tag: "v1.0.0"
+    branch "docs/42"
+    checkout "docs/42"
+    commit id: "Alteracao revisada"
+    checkout main
+    merge "docs/42" id: "M1"
+    commit id: "Validacao da versao" tag: "v1.1.0"
+    branch "fix/43"
+    checkout "fix/43"
+    commit id: "Correcao"
+    checkout main
+    merge "fix/43" tag: "v1.1.1" id: "M2"

@@ -1,0 +1,11 @@
+{
+  "theme": "neutral",
+  "securityLevel": "strict",
+  "deterministicIds": true,
+  "deterministicIDSeed": "engineering-playbook",
+  "htmlLabels": false,
+  "flowchart": {
+    "htmlLabels": false
+  },
+  "fontFamily": "sans-serif"
+}

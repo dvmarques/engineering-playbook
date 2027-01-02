@@ -1,0 +1,8 @@
+sequenceDiagram
+    actor Autor
+    participant CI
+    participant Revisor
+    Autor->>CI: Enviar fonte e SVG
+    CI-->>Autor: Resultado das validações
+    Autor->>Revisor: Solicitar revisão
+    Revisor-->>Autor: Parecer e ajustes
