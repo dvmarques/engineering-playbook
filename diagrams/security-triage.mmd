@@ -1,0 +1,18 @@
+flowchart TD
+    A["Executar análise"] --> B{"Execução completa?"}
+    B -->|Não| C["Corrigir falha técnica"]
+    C --> A
+    B -->|Sim| D{"Há achados?"}
+    D -->|Não| K["Avaliar gate e registrar evidência"]
+    D -->|Sim| E["Triar e priorizar por risco"]
+    E --> F{"Decisão de tratamento"}
+    F -->|Corrigir| G["Remediar ou mitigar"]
+    G --> H["Revalidar análise e testes"]
+    H --> B
+    F -->|Não aplicável| I["Documentar evidência de triagem"]
+    F -->|Risco aceito| J["Aprovar exceção com validade"]
+    I --> K
+    J --> K
+    K --> L{"Política atendida?"}
+    L -->|Não| E
+    L -->|Sim| M["Concluir controle e acompanhar pendências"]

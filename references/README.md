@@ -48,6 +48,22 @@ Catálogo de fontes públicas e decisões técnicas genéricas. Referências nã
 - [Android: Espresso](https://developer.android.com/training/testing/espresso) — testes de UI Views.
 - [Android: testes no Compose](https://developer.android.com/develop/ui/compose/testing) — testes de UI Compose.
 - [Playwright para Python](https://playwright.dev/python/docs/intro) — E2E web.
+- [NIST: Secure Software Development Framework](https://csrc.nist.gov/projects/ssdf) — práticas de desenvolvimento seguro e resposta a vulnerabilidades.
+- [FIRST: CVSS](https://www.first.org/cvss/) — severidade e vetores.
+- [FIRST: EPSS](https://www.first.org/epss/) — probabilidade estimada de exploração.
+- [CISA: Known Exploited Vulnerabilities Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) — evidência de exploração conhecida.
+- [NVD](https://nvd.nist.gov/) — dados de vulnerabilidades.
+- [OSV](https://osv.dev/) — advisories por ecossistema.
+- [Semgrep](https://semgrep.dev/docs/) — análise estática, regras e modos de execução.
+- [GitHub: code scanning](https://docs.github.com/en/code-security/concepts/code-scanning/code-scanning) — CodeQL e integração de resultados.
+- [OWASP Dependency-Check](https://dependency-check.github.io/DependencyCheck/) — análise de dependências e atualização de dados.
+- [OWASP Dependency-Check: supressões](https://dependency-check.github.io/DependencyCheck/general/suppression.html) — identificação incorreta e supressões específicas.
+- [OSV-Scanner](https://google.github.io/osv-scanner/) — análise de dependências e artefatos suportados.
+- [Trivy](https://trivy.dev/docs/latest/) — análise de vulnerabilidades, segredos e configurações conforme alvo.
+- [npm audit](https://docs.npmjs.com/cli/commands/npm-audit) — advisories de dependências npm.
+- [pip-audit](https://pypi.org/project/pip-audit/) — análise de dependências Python.
+- [Gitleaks](https://github.com/gitleaks/gitleaks) — detecção de segredos.
+- [GitHub: remoção de dados sensíveis de um repositório](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository) — limites do histórico Git e resposta a exposição.
 - [Semantic Versioning](https://semver.org/) — convenção de versionamento.
 
 Ao acrescentar uma referência, registre finalidade, versão ou data quando relevante e eventuais limitações. Não inclua referências privadas nem dados capazes de identificar experiências profissionais de origem.
