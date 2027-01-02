@@ -114,6 +114,16 @@ Catálogo de fontes públicas e decisões técnicas genéricas. Referências nã
 - [Release Please](https://github.com/googleapis/release-please) — preparação de versões e changelog.
 - [Changesets](https://github.com/changesets/changesets) — versionamento e changelog de pacotes, inclusive monorepos.
 - [Calendar Versioning](https://calver.org/) — alternativa de convenção temporal.
+- [OpenTelemetry: conceitos](https://opentelemetry.io/docs/concepts/) — sinais e componentes.
+- [OpenTelemetry: convenções semânticas](https://opentelemetry.io/docs/specs/semconv/) — nomes, atributos e unidades.
+- [OpenTelemetry: Collector](https://opentelemetry.io/docs/collector/) — recepção, processamento e exportação.
+- [OpenTelemetry: sampling](https://opentelemetry.io/docs/concepts/sampling/) — estratégias de amostragem.
+- [OpenTelemetry: tratamento de dados sensíveis](https://opentelemetry.io/docs/security/handling-sensitive-data/) — minimização e remoção de atributos.
+- [W3C Trace Context](https://www.w3.org/TR/trace-context/) — propagação de contexto.
+- [Prometheus: práticas de instrumentação](https://prometheus.io/docs/practices/instrumentation/) — métricas e cardinalidade.
+- [Google SRE Workbook: implementação de SLOs](https://sre.google/workbook/implementing-slos/) — indicadores e objetivos.
+- [Google SRE Workbook: alertas por SLO](https://sre.google/workbook/alerting-on-slos/) — burn rate e janelas.
+- [Prometheus: Alertmanager](https://prometheus.io/docs/alerting/latest/alertmanager/) — agrupamento e roteamento.
 - [Semantic Versioning](https://semver.org/) — convenção de versionamento.
 
 Ao acrescentar uma referência, registre finalidade, versão ou data quando relevante e eventuais limitações. Não inclua referências privadas nem dados capazes de identificar experiências profissionais de origem.

@@ -18,6 +18,7 @@ Manter um catálogo público de padrões reutilizáveis de engenharia de softwar
 - Ao atualizar dependências, siga o [padrão de gestão de dependências](standards/dependency-management.md). Prefira a versão estável mais recente compatível e validada, confira o grafo resolvido e registre impedimentos, testes e exceções; não integre automaticamente sem autorização.
 - Ao definir ou alterar pipelines, siga o [padrão de CI/CD](standards/ci-cd.md). Preserve resultados técnicos e de política, valide completude, use permissões mínimas e não publique, promova artefatos ou faça deploy sem autorização apropriada.
 - Ao preparar releases, siga o [padrão de release e versionamento](standards/release-management.md). Confira versão, SHA, tag, artefatos, autorização e propagação; não publique nem altere versões já distribuídas sem autorização apropriada.
+- Ao instrumentar software, siga o [padrão de observabilidade](standards/observability.md). Preserve semântica e correlação, limite cardinalidade e dados coletados, valide a entrega dos sinais e não exponha dados sensíveis nem confunda ausência de telemetria com sucesso.
 - Distinga propostas de implementações testadas. Não declare testes, revisões ou aprovações que não ocorreram.
 - Respeite a [política de publicação](policies/publication-license.md): CC BY 4.0 para conteúdo documental e MIT para código e automações. Indique o escopo em materiais mistos quando não for evidente e preserve atribuições e licenças de terceiros.
 
