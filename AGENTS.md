@@ -11,6 +11,7 @@ Manter um catálogo público de padrões reutilizáveis de engenharia de softwar
 - Pesquise os padrões existentes antes de criar novos. Evite duplicação e preserve decisões, referências, datas e limitações.
 - Separe requisitos gerais, políticas, perfis tecnológicos e implementações. Não transforme uma preferência de ferramenta em obrigação universal.
 - Identifique a aplicabilidade, o nível de exigência, as exceções, a validação e as fontes públicas de cada padrão.
+- Ao aplicar análise de qualidade, siga o [padrão de qualidade de código](standards/code-quality.md). Não remova código ou dependências apenas com base em achados automáticos; verifique contratos, entradas dinâmicas e evidências.
 - Distinga propostas de implementações testadas. Não declare testes, revisões ou aprovações que não ocorreram.
 - Respeite a [política de publicação](policies/publication-license.md): CC BY 4.0 para conteúdo documental e MIT para código e automações. Indique o escopo em materiais mistos quando não for evidente e preserve atribuições e licenças de terceiros.
 
