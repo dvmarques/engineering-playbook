@@ -12,7 +12,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[2]
 DIAGRAMS = ROOT / "diagrams"
 CONFIG = ROOT / "tools/docs/mermaid.json"
-IMAGE = "ghcr.io/mermaid-js/mermaid-cli/mermaid-cli:12.2.0"
+IMAGE = "minlag/mermaid-cli:12.2.0"
 LINK = re.compile(r"!?\[[^\]\n]+\]\(([^\s)]+)(?:\s+\"[^\"]*\")?\)")
 FENCE = re.compile(r"^\s*\x60{3,}.*$")
 
