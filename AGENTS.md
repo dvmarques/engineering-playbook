@@ -14,6 +14,7 @@ Manter um catálogo público de padrões reutilizáveis de engenharia de softwar
 - Ao aplicar análise de qualidade, siga o [padrão de qualidade de código](standards/code-quality.md). Não remova código ou dependências apenas com base em achados automáticos; verifique contratos, entradas dinâmicas e evidências.
 - Ao elaborar ou alterar testes, siga o [padrão de estratégia de testes](standards/testing-strategy.md). Preserve cenários e asserções relevantes, use dados sintéticos e declare resultados, falhas e limitações reais; não repita execuções apenas para obter sucesso.
 - Ao tratar achados de segurança, siga o [padrão de segurança de software](standards/software-security.md). Diferencie falhas técnicas de findings, preserve evidências redigidas e não aceite risco nem exponha segredos sem autorização apropriada.
+- Ao avaliar componentes de terceiros, siga o [padrão de compliance e SBOM](standards/license-compliance.md) e o [modelo de política de licenças](policies/dependency-licenses.md). Não presuma direitos, não descarte expressões ou avisos e não apresente análise técnica como parecer jurídico.
 - Distinga propostas de implementações testadas. Não declare testes, revisões ou aprovações que não ocorreram.
 - Respeite a [política de publicação](policies/publication-license.md): CC BY 4.0 para conteúdo documental e MIT para código e automações. Indique o escopo em materiais mistos quando não for evidente e preserve atribuições e licenças de terceiros.
 

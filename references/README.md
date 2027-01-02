@@ -68,6 +68,19 @@ Catálogo de fontes públicas e decisões técnicas genéricas. Referências nã
 - [OWASP MASTG: MobSF (Android)](https://mas.owasp.org/MASTG/tools/android/MASTG-TOOL-0002/) — inspeção estática de artefatos Android.
 - [ZAP: Automation Framework](https://www.zaproxy.org/docs/automate/automation-framework/) — definição de ambiente e automação de verificações dinâmicas.
 - [Trivy: análise de configuração Terraform](https://trivy.dev/docs/latest/tutorials/misconfiguration/terraform/) — análise de IaC e planos suportados.
+- [SPDX: expressões de licença, versão 2.3](https://spdx.github.io/spdx-spec/v2.3/SPDX-license-expressions/) — interpretação conforme versão.
+- [SPDX License List](https://spdx.org/licenses/) — identificadores e termos.
+- [CycloneDX: especificação](https://cyclonedx.org/specification/overview/) — modelo e formatos de inventário.
+- [CycloneDX: SBOM](https://www.cyclonedx.org/capabilities/sbom/) — componentes e relações.
+- [CycloneDX para npm](https://github.com/CycloneDX/cyclonedx-node-npm) — inventário Node.js/npm.
+- [CycloneDX Maven Plugin](https://github.com/CycloneDX/cyclonedx-maven-plugin) — dependências Maven.
+- [CycloneDX Gradle Plugin](https://github.com/CycloneDX/cyclonedx-gradle-plugin) — configurações e módulos Gradle.
+- [CycloneDX Python](https://github.com/CycloneDX/cyclonedx-python) — fontes de inventário Python.
+- [Syft](https://anchore.com/syft/) — inventário de imagens e sistemas de arquivos.
+- [ScanCode Toolkit: detecção de licenças](https://scancode-toolkit.readthedocs.io/en/latest/explanation/scancode-license-detection.html) — evidências de textos e avisos.
+- [OSS Review Toolkit](https://oss-review-toolkit.org/ort/docs/intro) — análise, avaliação de política e relatórios.
+- [REUSE Specification](https://reuse.software/spec/) — identificação de licença e copyright por arquivo.
+- [SPDX: exceções de licença](https://spdx.org/licenses/exceptions-index.html) — exceções padronizadas.
 - [Semantic Versioning](https://semver.org/) — convenção de versionamento.
 
 Ao acrescentar uma referência, registre finalidade, versão ou data quando relevante e eventuais limitações. Não inclua referências privadas nem dados capazes de identificar experiências profissionais de origem.
