@@ -17,5 +17,6 @@ Histórico das mudanças relevantes do Engineering Playbook. As entradas em **N�
 - Padrão de gestão e atualização de dependências, versões estáveis compatíveis, resolução reproduzível, automação ilustrativa, rollback e checklist de validação (#8).
 - Padrão de CI/CD e quality gates, orquestração, evidências, baselines, promoção de artefatos, recuperação e diagramas de fluxo (#9).
 - Padrão de gestão de releases e versionamento, SemVer, tags, notas, publicação, hotfix, recuperação, fluxograma e checklist (#10).
+- Padrão de observabilidade de software, OpenTelemetry, logs, métricas, traces, correlação, SLOs, alertas, privacidade e checklist (#11).
 
 Nenhuma versão publicada até o momento.
