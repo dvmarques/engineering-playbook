@@ -12,5 +12,6 @@ Cada item deve indicar o requisito correspondente, a evidência esperada e a con
 - [Compliance de licenças e SBOM](license-compliance.md) — inventário, política, evidências e auditoria de distribuição.
 - [Gestão e atualização de dependências](dependency-management.md) — adoção, revisão de upgrades e evidências.
 - [CI/CD e quality gates](ci-cd.md) — execução, evidências, promoção e recuperação.
+- [Gestão de releases e versionamento](release-management.md) — preparação, publicação, hotfix e recuperação.
 
 Consulte os [padrões](../standards/README.md) e o [índice geral](../README.md).

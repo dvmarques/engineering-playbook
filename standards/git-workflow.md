@@ -160,7 +160,7 @@ A configuração administrativa e a implementação de CI não fizeram parte da 
 - [ ] PR vinculada a issue, responsável, classificação, critérios de aceite e evidências.
 - [ ] Release e hotfix simulados ou validados em ambiente autorizado, quando aplicáveis.
 - [ ] Correções propagadas para todas as linhas afetadas, sem incluir mudanças futuras indevidamente.
-- [ ] Versão publicada rastreável ao commit, tag e artefatos; estratégia de recuperação e rollback definida conforme a política de releases. O procedimento detalhado de rollback será tratado na [issue #10 — Gestão de releases e versionamento](https://github.com/dvmarques/engineering-playbook/issues/10); este padrão não define sua execução.
+- [ ] Versão publicada rastreável ao commit, tag e artefatos; estratégia de recuperação e rollback definida conforme a política de releases. Consulte o [padrão de gestão de releases e versionamento](release-management.md) para publicação e recuperação; este padrão não define a execução do rollback.
 
 ## Referências públicas
 

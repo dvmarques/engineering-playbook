@@ -7,5 +7,6 @@ Cada modelo deve indicar o padrão correspondente, pré-requisitos, parâmetros,
 ## Catálogo
 
 - [Modelo de padrão técnico](standard.md) — estrutura documental reutilizável.
+- [Modelo de release notes](release-notes.md) — comunicação de versão e referência de evidências.
 
 Nenhum modelo executável para projetos consumidores está disponível nesta entrega. Consulte os [padrões](../standards/README.md) e o [índice geral](../README.md).
