@@ -19,15 +19,5 @@ jobs:
           persist-credentials: false
       - name: Testes do validador de SVG
         run: python3 -m unittest discover -s tools/docs -p 'test_*.py'
-      - name: Gerar SVG para versionamento inicial
-        run: |
-          python3 tools/docs/documentation.py --generate
-          python3 - <<'PY'
-          import json
-          from pathlib import Path
-          path = Path("diagrams/security-triage.svg")
-          data = path.read_text(encoding="utf-8")
-          for offset in range(0, len(data), 1800):
-              print("SVG_CHUNK", path.name, offset, json.dumps(data[offset:offset+1800], ensure_ascii=True))
-          print("SVG_END", path.name, len(data))
-          PY
+      - name: Validar links e regeneração dos SVGs
+        run: python3 tools/docs/documentation.py --check
