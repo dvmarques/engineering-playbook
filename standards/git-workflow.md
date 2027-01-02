@@ -148,9 +148,9 @@ Configuração recomendada no GitHub, a ser aplicada somente com autorização a
 | Squash merge | Habilitado |
 | Exclusão automática de branches integradas | Habilitada |
 | Proteção da main | Não configurada |
-| CI e checks obrigatórios | Não configurados nesta etapa |
+| CI e checks obrigatórios | Não configurados na data da observação |
 
-A configuração administrativa e a implementação de CI não fazem parte desta entrega documental. O estado observado não equivale à implementação de todos os controles recomendados.
+A configuração administrativa e a implementação de CI não fizeram parte da entrega de governança Git. O [padrão de documentação](documentation.md) descreve a validação documental introduzida posteriormente. O estado observado não equivale à implementação de todos os controles recomendados.
 
 ## Validação de adoção
 

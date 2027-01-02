@@ -1,6 +1,6 @@
 # Ferramentas de documentação
 
-A validação usa Python 3 (biblioteca padrão) e Mermaid CLI em container Docker. A versão do renderizador está definida em `documentation.py`. O container não recebe credenciais e é executado sem rede durante a renderização.
+A validação usa Python 3 (biblioteca padrão) e Mermaid CLI em container Docker. A imagem oficial do Mermaid CLI 12.0.1 (linux/amd64) está fixada por digest em `documentation.py`. Atualize o digest de forma deliberada e regenere os SVGs ao mudar de versão. O container não recebe credenciais e é executado sem rede durante a renderização.
 
 A partir da raiz do repositório:
 

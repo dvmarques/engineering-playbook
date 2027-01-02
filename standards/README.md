@@ -9,7 +9,6 @@ Cada padrão deve descrever objetivo, aplicabilidade, nível de exigência (obri
 | Padrão | Nível | Maturidade |
 | --- | --- | --- |
 | [Governança Git e fluxo de branches](git-workflow.md) | Recomendado; controles comuns obrigatórios quando adotados | Documentado |
-
 | [Documentação técnica](documentation.md) | Recomendado; controles obrigatórios quando adotado | Documentado |
 
 Os demais temas estão no [roadmap de issues](https://github.com/dvmarques/engineering-playbook/issues): qualidade, testes, segurança, dependências, CI/CD, releases, observabilidade e especificações.

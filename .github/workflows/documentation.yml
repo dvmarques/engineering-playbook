@@ -17,16 +17,5 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Gerar e validar diagramas (preparação inicial)
-        run: python3 tools/docs/documentation.py --generate
-      - name: Exportar SVGs públicos para a preparação inicial
-        run: |
-          python3 - <<'PY'
-          import json
-          from pathlib import Path
-          for path in sorted(Path("diagrams").glob("*.svg")):
-              data = path.read_text(encoding="utf-8")
-              for i in range(0, len(data), 1500):
-                  print("SVG_CHUNK", path.name, i, json.dumps(data[i:i+1500], ensure_ascii=True))
-              print("SVG_END", path.name, len(data))
-          PY
+      - name: Validar links e regeneração dos SVGs
+        run: python3 tools/docs/documentation.py --check
