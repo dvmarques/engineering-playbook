@@ -19,5 +19,6 @@ Histórico das mudanças relevantes do Engineering Playbook. As entradas em **N�
 - Padrão de gestão de releases e versionamento, SemVer, tags, notas, publicação, hotfix, recuperação, fluxograma e checklist (#10).
 - Padrão de observabilidade de software, OpenTelemetry, logs, métricas, traces, correlação, SLOs, alertas, privacidade e checklist (#11).
 - Padrão de desenvolvimento orientado por especificações (SDD), OpenSpec como referência, decisões arquiteturais seletivas, modelos de spec e ADR, rastreabilidade e checklist (#12).
+- Padrão de desenvolvimento com IA e governança de agentes, instruções hierárquicas, autonomia, segurança, skills, modelos reutilizáveis e checklist (#13).
 
 Nenhuma versão publicada até o momento.
