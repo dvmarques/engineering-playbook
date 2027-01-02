@@ -32,11 +32,13 @@ Avaliar cobertura da linguagem e do framework, reconhecimento de módulos e entr
 | Ecossistema | Formatação e lint | Análise de qualidade e uso |
 | --- | --- | --- |
 | JavaScript / TypeScript | Prettier, ESLint, TypeScript | Knip para arquivos, exports e dependências; regras ESLint e type checker |
-| Java / JVM | Spotless ou Checkstyle, compilador | PMD, SpotBugs; Maven Dependency Plugin em projetos Maven |
-| Android / Kotlin | Android Lint, ktlint ou equivalente | Android Lint, detekt e análise de dependências compatível com Gradle |
-| Python | Ruff (lint e formatação), type checker quando aplicável | Regras de imports e símbolos não utilizados; análise adicional de alcançabilidade ou dependências quando necessária |
+| Java / JVM | Spotless ou Checkstyle, compilador | PMD, SpotBugs; Maven Dependency Plugin (Maven) ou Dependency Analysis Gradle Plugin (Gradle) |
+| Android / Kotlin | Android Lint, ktlint ou equivalente | Android Lint, detekt; Dependency Analysis Gradle Plugin quando compatível |
+| Python | Ruff (lint e formatação), type checker quando aplicável | Ruff para imports e variáveis não utilizados; Vulture para candidatos a código morto; deptry para dependências |
 
-As opções não são cumulativas nem obrigatórias. A adoção concreta pertence ao perfil tecnológico e à configuração do projeto. Não atribuir à ferramenta cobertura que ela não oferece; por exemplo, uma regra de variável não utilizada não substitui análise do grafo de módulos. Conferir a documentação da versão instalada antes de selecionar regras e interpretar códigos de saída.
+A matriz é ilustrativa, não exaustiva: apresenta alternativas de entrada por ecossistema, sem garantir cobertura completa ou recomendar a instalação conjunta. As opções não são cumulativas nem obrigatórias. A adoção concreta pertence ao perfil tecnológico e à configuração do projeto. Não atribuir à ferramenta cobertura que ela não oferece; por exemplo, uma regra de variável não utilizada não substitui análise do grafo de módulos. Conferir a documentação da versão instalada antes de selecionar regras e interpretar códigos de saída.
+
+Em projetos Gradle, conferir a compatibilidade do Dependency Analysis Gradle Plugin com a versão do Gradle, os plugins e as variantes analisadas. Recomendações de dependências exigem revisão de uso em runtime e contratos. Em Python, Vulture identifica candidatos com base em análise estática e pode não reconhecer chamadas dinâmicas; deptry compara imports e dependências declaradas, com limitações para plugins, ferramentas de desenvolvimento, dependências opcionais e imports dinâmicos. Configurar o escopo e verificar o uso real antes de remover qualquer elemento.
 
 ## Detectar código morto com segurança
 
@@ -138,9 +140,22 @@ Utilizar o [checklist de adoção e auditoria](../checklists/code-quality.md). P
 
 ## Referências públicas
 
+Fontes oficiais das ferramentas ilustradas, selecionadas para orientar configuração, interpretação de resultados e limites de cobertura. São pontos de partida, não uma lista de versões homologadas; consultar a documentação correspondente à versão escolhida no projeto.
+
+- [Prettier: CLI](https://prettier.io/docs/cli) — formatação e verificação.
+- [TypeScript: TSConfig](https://www.typescriptlang.org/tsconfig/) — configuração do compilador e da checagem de tipos.
 - [ESLint: referência da CLI](https://eslint.org/docs/latest/use/command-line-interface) — execução e códigos de saída.
 - [Knip: configuração de arquivos do projeto](https://knip.dev/guides/configuring-project-files) — entradas e escopo da análise.
 - [Maven Dependency Plugin: dependency:analyze](https://maven.apache.org/plugins/maven-dependency-plugin/analyze-mojo.html) — análise de dependências e limites de bytecode.
+- [Spotless](https://github.com/diffplug/spotless) — formatação automatizada.
+- [Checkstyle](https://checkstyle.org/) — regras de estilo Java.
+- [PMD](https://pmd.github.io/pmd/index.html) — análise de código-fonte e duplicação.
+- [SpotBugs](https://spotbugs.readthedocs.io/en/stable/) — análise de bytecode Java.
+- [Dependency Analysis Gradle Plugin](https://github.com/autonomousapps/dependency-analysis-gradle-plugin) — análise de uso e escopo de dependências JVM/Android.
 - [Android Developers: lint](https://developer.android.com/studio/write/lint) — análise estática de código e recursos Android.
+- [detekt](https://detekt.dev/docs/intro/) — análise de qualidade Kotlin.
+- [Ruff](https://docs.astral.sh/ruff/) — lint e formatação Python.
+- [Vulture](https://github.com/jendrikseipp/vulture) — candidatos a código morto Python e tratamento de falsos positivos.
+- [deptry](https://deptry.com/usage/) — análise de dependências Python e configuração do escopo.
 
 Voltar ao [catálogo de padrões](README.md).
