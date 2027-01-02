@@ -11,7 +11,8 @@ Cada padrão deve descrever objetivo, aplicabilidade, nível de exigência (obri
 | [Governança Git e fluxo de branches](git-workflow.md) | Recomendado; controles comuns obrigatórios quando adotados | Documentado |
 | [Documentação técnica](documentation.md) | Recomendado; controles obrigatórios quando adotado | Documentado |
 | [Qualidade de código e detecção de código morto](code-quality.md) | Recomendado; controles obrigatórios quando adotados | Documentado |
+| [Estratégia de testes e cobertura](testing-strategy.md) | Recomendado; controles obrigatórios quando adotados | Documentado |
 
-Os demais temas estão no [roadmap de issues](https://github.com/dvmarques/engineering-playbook/issues): testes, segurança, dependências, CI/CD, releases, observabilidade e especificações.
+Os demais temas estão no [roadmap de issues](https://github.com/dvmarques/engineering-playbook/issues): segurança, dependências, CI/CD, releases, observabilidade e especificações.
 
 As [políticas](../policies/README.md) detalham critérios de decisão; os [perfis](../profiles/README.md) explicam a aplicação por tecnologia. Consulte o [índice geral](../README.md).

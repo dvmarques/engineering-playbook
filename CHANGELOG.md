@@ -11,5 +11,6 @@ Histórico das mudanças relevantes do Engineering Playbook. As entradas em **N�
 - Padrão de governança Git com GitHub Flow, GitFlow, releases, hotfixes, estratégias de integração e critérios de adoção (#2).
 - Padrão de documentação técnica, modelo de padrão, fontes Mermaid e imagens SVG versionadas, com validação de documentação (#3).
 - Padrão de qualidade de código, análise de código morto e dependências, adoção incremental de gates e checklist de validação (#4).
+- Padrão de estratégia de testes e cobertura, níveis por risco, tratamento de instabilidade, segurança de dados de teste e checklist de cenários críticos (#5).
 
 Nenhuma versão publicada até o momento.

@@ -25,6 +25,19 @@ Catálogo de fontes públicas e decisões técnicas genéricas. Referências nã
 - [Ruff](https://docs.astral.sh/ruff/) — lint e formatação Python.
 - [Vulture](https://github.com/jendrikseipp/vulture) — candidatos a código morto Python.
 - [deptry](https://deptry.com/usage/) — análise de dependências Python.
+- [Practical Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html) — organização dos níveis de testes.
+- [Vitest](https://vitest.dev/guide/) — testes JavaScript/TypeScript.
+- [Jest](https://jestjs.io/docs/getting-started) — testes JavaScript.
+- [Testing Library](https://testing-library.com/docs/) — testes de componentes.
+- [Playwright: boas práticas](https://playwright.dev/docs/best-practices) — testes de jornadas web.
+- [JUnit](https://docs.junit.org/current/user-guide/) — testes JVM.
+- [Testcontainers](https://testcontainers.com/) — dependências isoladas.
+- [JaCoCo](https://www.jacoco.org/jacoco/trunk/doc/counters.html) — métricas de cobertura.
+- [Android: fundamentos de testes](https://developer.android.com/training/testing/fundamentals) — testes locais e instrumentados.
+- [pytest](https://docs.pytest.org/en/stable/) — testes Python.
+- [Python: unittest](https://docs.python.org/3/library/unittest.html) — testes na biblioteca padrão.
+- [coverage.py](https://coverage.readthedocs.io/en/latest/) — cobertura Python.
+- [Pact](https://docs.pact.io/) — testes de contrato.
 - [Semantic Versioning](https://semver.org/) — convenção de versionamento.
 
 Ao acrescentar uma referência, registre finalidade, versão ou data quando relevante e eventuais limitações. Não inclua referências privadas nem dados capazes de identificar experiências profissionais de origem.

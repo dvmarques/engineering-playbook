@@ -6,4 +6,7 @@ Cada item deve indicar o requisito correspondente, a evidência esperada e a con
 
 ## Catálogo
 
-- [Qualidade de código e detecção de código morto](code-quality.md) — roteiro de adoção e auditoria. Consulte os [padrões](../standards/README.md) e o [índice geral](../README.md).
+- [Qualidade de código e detecção de código morto](code-quality.md) — roteiro de adoção e auditoria.
+- [Estratégia de testes e cobertura](testing-strategy.md) — roteiro de adoção, auditoria e catálogo de cenários.
+
+Consulte os [padrões](../standards/README.md) e o [índice geral](../README.md).
