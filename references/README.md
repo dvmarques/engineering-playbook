@@ -132,6 +132,13 @@ Catálogo de fontes públicas e decisões técnicas genéricas. Referências nã
 - [Michael Nygard: Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) — registro leve de decisões arquiteturais.
 - [ADR Templates](https://adr.github.io/adr-templates/) — alternativas de estrutura e status.
 - [MADR](https://adr.github.io/madr/) — registro de alternativas, decisão e justificativa.
+- [AGENTS.md](https://agents.md/) — convenção de instruções de projeto.
+- [Agent Skills: especificação](https://agentskills.io/specification) — formato de skills e recursos opcionais; conferir suporte do cliente.
+- [Model Context Protocol: documentação](https://modelcontextprotocol.io/) — protocolo e arquitetura de integração.
+- [MCP: práticas de segurança](https://modelcontextprotocol.io/specification/latest/basic/security_best_practices) — riscos e controles de integração.
+- [OWASP: Prompt Injection Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html) — defesa em profundidade.
+- [OWASP: riscos de aplicações de IA generativa](https://genai.owasp.org/llm-top-10/) — riscos de aplicações e agentes.
+- [NIST: AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — governança e gestão de riscos de IA.
 - [Semantic Versioning](https://semver.org/) — convenção de versionamento.
 
 Ao acrescentar uma referência, registre finalidade, versão ou data quando relevante e eventuais limitações. Não inclua referências privadas nem dados capazes de identificar experiências profissionais de origem.

@@ -15,5 +15,6 @@ Cada item deve indicar o requisito correspondente, a evidência esperada e a con
 - [Gestão de releases e versionamento](release-management.md) — preparação, publicação, hotfix e recuperação.
 - [Observabilidade de software](observability.md) — instrumentação, sinais, alertas e auditoria.
 - [SDD e decisões arquiteturais](spec-driven-development.md) — classificação, rastreabilidade, consolidação e ADRs.
+- [Desenvolvimento com IA e governança de agentes](ai-agent-governance.md) — autorização, ferramentas, contexto, skills e revisão.
 
 Consulte os [padrões](../standards/README.md) e o [índice geral](../README.md).

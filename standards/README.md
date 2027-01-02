@@ -19,6 +19,7 @@ Cada padrão deve descrever objetivo, aplicabilidade, nível de exigência (obri
 | [Gestão de releases e versionamento](release-management.md) | Recomendado; controles obrigatórios quando adotados | Documentado |
 | [Observabilidade de software](observability.md) | Recomendado; controles obrigatórios quando adotados | Documentado |
 | [SDD e decisões arquiteturais](spec-driven-development.md) | Recomendado; controles obrigatórios quando adotados | Documentado |
+| [Desenvolvimento com IA e governança de agentes](ai-agent-governance.md) | Recomendado; controles obrigatórios quando adotados | Documentado |
 
 Consulte o [roadmap de issues](https://github.com/dvmarques/engineering-playbook/issues) para acompanhar a evolução do catálogo.
 
