@@ -1,0 +1,17 @@
+flowchart TD
+    A{"Tipo de entrega?"}
+    A -->|Regular| B["Selecionar candidato aprovado"]
+    A -->|Hotfix| C["Partir da versão afetada"]
+    C --> D["Correção e regressão"]
+    B --> E["Definir versão e preparar notas"]
+    D --> E
+    E --> F["Integrar na linha de destino"]
+    F --> G["Validar commit e artefatos finais"]
+    G --> H{"Gates e autorização?"}
+    H -->|Não| I["Corrigir e revalidar"]
+    I --> E
+    H -->|Sim| J["Criar tag e publicar versão"]
+    J --> K{"Publicação verificada?"}
+    K -->|Não| L["Conter falha e decidir recuperação"]
+    K -->|Sim| M["Propagar para linhas aplicáveis"]
+    M --> N["Validar destinos e encerrar"]

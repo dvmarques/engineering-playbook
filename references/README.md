@@ -107,6 +107,13 @@ Catálogo de fontes públicas e decisões técnicas genéricas. Referências nã
 - [Jenkins: Pipeline](https://www.jenkins.io/doc/book/pipeline/) — orquestração como código.
 - [Cloud Build: visão geral](https://cloud.google.com/build/docs/overview) — execução gerenciada de builds.
 - [SLSA](https://slsa.dev/spec/) — proveniência e integridade de supply chain.
+- [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) — organização de mudanças para pessoas.
+- [Git: tag](https://git-scm.com/docs/git-tag) — tags anotadas e assinadas.
+- [GitHub: releases](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases) — publicação vinculada a versões.
+- [GitHub: notas de release geradas automaticamente](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes) — apoio à preparação de notas.
+- [Release Please](https://github.com/googleapis/release-please) — preparação de versões e changelog.
+- [Changesets](https://github.com/changesets/changesets) — versionamento e changelog de pacotes, inclusive monorepos.
+- [Calendar Versioning](https://calver.org/) — alternativa de convenção temporal.
 - [Semantic Versioning](https://semver.org/) — convenção de versionamento.
 
 Ao acrescentar uma referência, registre finalidade, versão ou data quando relevante e eventuais limitações. Não inclua referências privadas nem dados capazes de identificar experiências profissionais de origem.
