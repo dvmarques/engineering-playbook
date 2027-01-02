@@ -81,6 +81,13 @@ Catálogo de fontes públicas e decisões técnicas genéricas. Referências nã
 - [OSS Review Toolkit](https://oss-review-toolkit.org/ort/docs/intro) — análise, avaliação de política e relatórios.
 - [REUSE Specification](https://reuse.software/spec/) — identificação de licença e copyright por arquivo.
 - [SPDX: exceções de licença](https://spdx.org/licenses/exceptions-index.html) — exceções padronizadas.
+- [CycloneDX .NET](https://github.com/CycloneDX/cyclonedx-dotnet) — inventário de projetos .NET.
+- [CycloneDX Go modules](https://github.com/CycloneDX/cyclonedx-gomod) — inventários de módulo, aplicação e binário Go.
+- [CycloneDX Rust Cargo](https://github.com/CycloneDX/cyclonedx-rust-cargo) — inventário conforme alvos e configuração Cargo.
+- [CycloneDX PHP Composer](https://github.com/CycloneDX/cyclonedx-php-composer) — inventário Composer.
+- [Syft: catalogadores](https://oss.anchore.com/docs/guides/sbom/catalogers/) — cobertura por ecossistema e tipo de alvo.
+- [Syft: formatos de saída](https://oss.anchore.com/docs/guides/sbom/formats/) — SPDX, CycloneDX e limites de representação.
+- [Microsoft SBOM Tool](https://github.com/microsoft/sbom-tool) — geração SPDX de inventário de artefatos e componentes de build.
 - [Semantic Versioning](https://semver.org/) — convenção de versionamento.
 
 Ao acrescentar uma referência, registre finalidade, versão ou data quando relevante e eventuais limitações. Não inclua referências privadas nem dados capazes de identificar experiências profissionais de origem.

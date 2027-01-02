@@ -22,7 +22,9 @@ Roteiro de adoção e auditoria do [padrão de compliance e SBOM](../standards/l
 | [ ] CI e baseline | Execuções completas, comparação por identidade e política | Controles automatizados |
 | [ ] Falha técnica | Evidência de que não aprova gate nem promove referência | Controles automatizados |
 | [ ] Revisão competente | Decisões jurídicas ou contratuais necessárias registradas | Dúvidas e condições específicas |
-| [ ] Segurança das evidências | Acesso, retenção e publicação autorizada | Todos |
+| [ ] Retenção | Política aprovada por tipo de execução e ciclo de vida, armazenamento durável, preservação da baseline e evidências vinculadas | Todos |
+| [ ] Entrega do SBOM | Critério de entrega, versão/digest, canal autorizado, integridade, acesso e revisões | Quando distribuído ou exigido |
+| [ ] Segurança das evidências | Controle de acesso, revisão de dados sensíveis e descarte autorizado | Todos |
 
 ## Modelo de registro de componente
 
@@ -42,5 +44,7 @@ Os exemplos são fictícios; o resultado concreto depende da política aprovada 
 | Exceção expirada | Regra vigente aplicada, sem renovação implícita |
 | Aviso exigido ausente do pacote final | Controle de distribuição não aprovado |
 | SBOM inválido ou resolução parcial | Falha técnica; referência anterior preservada |
+| Artefato ainda suportado com prazo de CI expirado | Evidências duráveis preservadas conforme política de ciclo de vida |
+| SBOM revisado por correção de metadado | Histórico e vínculo ao mesmo digest preservados; destinatário autorizado consegue acessar a revisão |
 
 Voltar ao [catálogo de checklists](README.md).

@@ -63,9 +63,17 @@ Exemplos não exaustivos. Escolher conforme ecossistema, cobertura de dependênc
 | Java/Maven | CycloneDX Maven Plugin e grafo resolvido |
 | Gradle/Android | CycloneDX Gradle Plugin, configurações/variantes resolvidas e inspeção do APK/AAR |
 | Python | cyclonedx-python (cyclonedx-bom), ambiente ou lockfile conforme suporte |
+| .NET/NuGet | CycloneDX .NET; conferir projetos referenciados, frameworks-alvo e dependências restauradas |
+| Go | cyclonedx-gomod; distinguir inventário de módulo e de aplicação/binário, tags e plataforma |
+| Rust/Cargo | cargo-cyclonedx; conferir features, alvo e dependências resolvidas |
+| Ruby/Bundler | Syft com catalogadores Ruby; confrontar Gemfile.lock, gems instaladas e grupos utilizados |
+| PHP/Composer | CycloneDX PHP Composer; verificar lockfile, escopos de desenvolvimento e conteúdo de vendor |
 | Containers e filesystem | Syft, com escopo e catalogadores adequados ao alvo |
+| Geração SPDX | Syft (saída SPDX JSON ou tag-value); Microsoft SBOM Tool para inventário de arquivos do artefato e componentes do build, conforme versão e suporte |
 | Análise de licenças e copyright por arquivo | ScanCode Toolkit; REUSE para identificação de termos do conteúdo próprio |
 | Orquestração e avaliação de política | OSS Review Toolkit (ORT), conforme ecossistema e configuração |
+
+A matriz é uma seleção ilustrativa, não exaustiva nem uma homologação de ferramentas. A escolha concreta, inclusive versões, manutenção, configurações, fontes de evidência e testes de cobertura, pertence aos perfis tecnológicos e ao projeto. Syft oferece tanto SPDX quanto CycloneDX; não inferir que a cobertura ou os campos sejam idênticos entre formatos. Para Microsoft SBOM Tool, avaliar compatibilidade do schema, cobertura dos detectores, manutenção e suporte antes de adotar. Conservar a evidência original e validar relações, licenças e informações perdidas em eventual conversão.
 
 Geradores de SBOM podem fornecer somente metadados de licença; ferramentas de detecção por arquivo ajudam a verificar textos, avisos e recursos incorporados. ORT pode combinar resolução, scanners, avaliação de política e relatórios. Nenhum deles garante que o conteúdo efetivamente distribuído está completamente inventariado. Conferir a documentação da versão adotada, validar dependências opcionais e variantes e evitar executar scripts de instalação ou build não confiáveis com permissões elevadas.
 
@@ -119,6 +127,26 @@ Comparar identidades, ocorrências, escopos, versões, expressões, classificaç
 
 Versionar configuração e política, registrar comandos, ferramentas, versões, entradas e resultados. Preservar evidência de cobertura, revisão de licenças, decisões, avisos e validade de exceções. Não introduzir efeitos de deploy ou publicação na análise. A eventual disponibilização de SBOM ao destinatário depende de política, obrigações e autorização, pois pode revelar componentes privados.
 
+## Retenção, revisão e entrega do SBOM
+
+Definir política de retenção por tipo de evidência antes de automatizar a publicação. O responsável pelo produto e pelo compliance deve aprovar prazos considerando ciclo de vida, versões ainda distribuídas ou implantadas, suporte, capacidade de investigação, obrigações contratuais e legais, privacidade e custos. Não há prazo universal aplicável a todos os projetos.
+
+| Evidência | Quando guardar | Prazo ilustrativo para uma política inicial |
+| --- | --- | --- |
+| PR e builds não distribuídos | Resultado, escopo, commit e evidências de decisões e falhas | 90 dias após encerramento da PR ou execução |
+| Linha de integração e análises periódicas | Inventário validado, relatórios e histórico de comparação | 180 dias após execução; preservar baseline vigente e evidências referenciadas até substituição válida e revisão |
+| Releases e artefatos distribuídos ou implantados | SBOM do artefato efetivo, digest, política, decisões, avisos e evidências de validação | Durante distribuição, operação e suporte da versão, mais 12 meses após o término do último desses períodos |
+
+Os prazos são exemplos propostos, sujeitos à aprovação; não constituem obrigação normativa. Preservar evidências de decisões, exceções e correções enquanto necessárias ao artefato e aos prazos aplicáveis. Não apagar evidência vinculada a investigação, auditoria, litígio, obrigação de preservação ou versão ainda em uso apenas por expiração do armazenamento padrão de CI. Conciliar requisitos de retenção, descarte seguro e proteção de dados com o responsável competente. Definir responsável, início da contagem, armazenamento durável, acesso, integridade, recuperação e revisão periódica; não depender exclusivamente de links temporários de pipelines.
+
+### Publicação e atualização
+
+- Gerar e validar SBOM para cada versão ou artefato efetivamente distribuído quando o controle for adotado ou exigido; se builds distintos produzirem conteúdo diferente, preservar identidade e inventário de cada um. Corrigir erros de inventário por revisão identificada, mantendo vínculo ao mesmo artefato e histórico de versões do SBOM; uma mudança de conteúdo do software exige inventário correspondente ao novo artefato.
+- Entregar o SBOM ao destinatário quando exigido por contrato, legislação, política aprovada ou compromisso de distribuição. Para software público, considerar disponibilizá-lo como artefato da release ou atestação vinculada ao digest. Para software interno, manter acesso aos responsáveis autorizados; para distribuição restrita, usar portal autenticado, registro de artefatos ou outro canal acordado. Não tornar público automaticamente o inventário de software privado.
+- Definir formato/schema, identificação do produto e versão, associação ao artefato, integridade, canal, permissões e procedimento de acesso a revisões e correções. Validar o documento que será entregue e a capacidade de o destinatário autorizado recuperá-lo. Registrar data, versão, destino ou canal e evidência de publicação.
+- Revisar informações sensíveis antes de disponibilizar. Não incluir credenciais, caminhos internos desnecessários ou dados não autorizados. Se a política permitir limitar informações da cópia destinada ao consumidor, manter inventário completo sob acesso adequado, declarar escopo e lacunas da versão entregue e verificar que ela satisfaz as obrigações aplicáveis. Não redigir de forma a mascarar componentes ou obrigações exigidas.
+- Distinguir entrega de SBOM, entrega de avisos de terceiros e disponibilização de código-fonte quando exigida: um documento não substitui os demais. Manter falhas de geração ou cobertura visíveis e resolver pendências obrigatórias antes da distribuição.
+
 ## Alternativas e exceções
 
 Projetos pequenos podem iniciar com grafo resolvido, inventário manual de assets e revisão dos avisos, evoluindo para SBOM estruturado e automação conforme risco. Quando um gerador não cobrir determinada variante ou arquivo, complementar com evidências manuais ou outra ferramenta e registrar limites. Exceções de política não dispensam os direitos necessários e obrigações aplicáveis.
@@ -141,5 +169,12 @@ Usar o [checklist de compliance e SBOM](../checklists/license-compliance.md). Te
 - [ScanCode Toolkit: detecção de licenças](https://scancode-toolkit.readthedocs.io/en/latest/explanation/scancode-license-detection.html) — evidências de textos e avisos.
 - [OSS Review Toolkit](https://oss-review-toolkit.org/ort/docs/intro) — análise, avaliação de política e relatórios.
 - [REUSE Specification](https://reuse.software/spec/) — identificação de licença e copyright por arquivo.
+- [CycloneDX .NET](https://github.com/CycloneDX/cyclonedx-dotnet) — inventário de projetos .NET.
+- [CycloneDX Go modules](https://github.com/CycloneDX/cyclonedx-gomod) — inventários de módulo, aplicação e binário Go.
+- [CycloneDX Rust Cargo](https://github.com/CycloneDX/cyclonedx-rust-cargo) — inventário conforme alvos e configuração Cargo.
+- [CycloneDX PHP Composer](https://github.com/CycloneDX/cyclonedx-php-composer) — inventário Composer.
+- [Syft: catalogadores](https://oss.anchore.com/docs/guides/sbom/catalogers/) — cobertura por ecossistema e tipo de alvo.
+- [Syft: formatos de saída](https://oss.anchore.com/docs/guides/sbom/formats/) — SPDX, CycloneDX e limites de representação.
+- [Microsoft SBOM Tool](https://github.com/microsoft/sbom-tool) — geração SPDX de inventário de artefatos e componentes de build.
 
 Voltar ao [catálogo de padrões](README.md).
